@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【A案 修正版（青＋紺）】大宮中央総合病院｜さいたま市北区の総合病院・24時間救急（北大宮・鉄道博物館駅）</title>
+<meta name="description" content="さいたま市北区の大宮中央総合病院（255床）。24時間365日の救急受入、内視鏡・透析・回復期リハビリ・人間ドックに対応。外来受付時間・休診情報・外来担当医表、アクセスはこちら。">
+<link rel="canonical" href="https://ocgh.jp/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大宮中央総合病院｜さいたま市北区の総合病院・24時間救急">
+<meta property="og:url" content="https://ocgh.jp/">
+<!-- デザインカンプ A案 修正版 r1（blue-a.html を複製。修正はこのファイルに入れる）。元：デザインカンプ v1（2026-11-18）。写真は現行サイト ocgh.jp の画像を仮使用。撮影後に差し替え -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Hospital",
+  "name": "大宮中央総合病院",
+  "alternateName": ["大宮中央病院", "医療法人ヘブロン会 大宮中央総合病院"],
+  "url": "https://ocgh.jp/",
+  "logo": "https://ocgh.jp/wp-content/themes/original/cmn/images/logo.png",
+  "telephone": "+81-48-663-2501",
+  "faxNumber": "+81-48-666-4673",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "331-0814",
+    "addressRegion": "埼玉県",
+    "addressLocality": "さいたま市北区",
+    "streetAddress": "東大成町1-227",
+    "addressCountry": "JP"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "16:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "11:30"}
+  ],
+  "medicalSpecialty": ["Emergency", "Orthopedic", "Gastroenterologic", "Surgical", "PlasticSurgery", "Otolaryngologic", "Urologic", "Nephrology"],
+  "availableService": {"@type": "MedicalProcedure", "name": "24時間365日の救急受入"},
+  "sameAs": ["https://www.instagram.com/oomiya_cgh/"]
+}
+</script>
+<style>
+:root{
+  /* A案：青＋紺＋黄緑（カラー提案PDF 1ページ目）。夜間・救急の目立たせ色は黄緑 */
+  --green:#4F8EF0; --green-d:#2B62C9; --green-dd:#1B2A5C; --btn:#2B62C9; --green-l:#E2ECFC; --green-ll:#F3F7FE;
+  --yellow:#DDF04A; --yellow-l:#F1F8C2; --yellow-ink:#1B2A5C; --orange:#1B2A5C; --orange-d:#2B62C9;
+  --red:#DDF04A; --red-d:#B9CC22; --red-l:#EEF2F8; --red-ink:#1B2A5C; --red-t:#1B2A5C; --er-lbl:#4F8EF0;
+  --cream:#F6F8FC; --cream2:#ECF0F7; --ink:#1F2638; --sub:#5F6676; --line:#DCE2EC; --white:#fff;
+  --ov:rgba(27,42,92,.75); --ring:#B9CFF5;
+  --r-s:3px; --r:6px; --r-l:8px;
+  --shadow:0 6px 24px rgba(27,42,92,.08);
+  --maru:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;
+  --sans:"Noto Sans JP","Hiragino Sans",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);font-size:16px;line-height:1.85;letter-spacing:.03em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block;height:auto}
+ul{list-style:none}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.sec{padding:104px 0;position:relative}
+.sec-head{margin-bottom:40px}
+.en{display:inline-flex;align-items:center;gap:10px;font-family:var(--maru);font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--green-d)}
+.en::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 4px var(--yellow-l)}
+h2{font-family:var(--maru);font-size:34px;line-height:1.45;font-weight:700;margin-top:8px;letter-spacing:.04em}
+h3{font-family:var(--maru);font-weight:700;line-height:1.5}
+.lead{color:var(--sub);margin-top:14px;max-width:720px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 26px;border-radius:var(--r-s);font-weight:700;font-size:15px;border:2px solid var(--green);color:var(--green-d);background:#fff;transition:.2s}
+.btn:hover{background:var(--green-l)}
+.btn.fill{background:var(--btn);border-color:var(--btn);color:#fff}
+.btn.fill:hover{background:var(--green-dd);border-color:var(--green-dd)}
+.btn.red{background:var(--red);border-color:var(--red);color:var(--red-ink)}
+.btn.red:hover{background:var(--red-d)}
+.btn .i{font-size:18px}
+.more{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--green-d);font-size:14px}
+.more .i{transition:.2s}
+a:hover .more .i,.more:hover .i{transform:translateX(4px)}
+.tmp{font-size:11px;color:var(--orange-d);background:var(--yellow-l);padding:0 6px;border-radius:4px;margin-left:4px;white-space:nowrap;font-weight:500;letter-spacing:0}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== ヘッダー ===== */
+.alert{background:var(--yellow-l);color:var(--ink);font-size:14px}
+.alert .wrap{display:flex;gap:14px;align-items:center;padding-top:9px;padding-bottom:9px}
+.alert b{background:var(--ink);color:#fff;font-size:12px;padding:1px 10px;border-radius:var(--r-s);flex:none}
+.alert a{text-decoration:underline;text-underline-offset:3px}
+header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
+.hd-in{display:flex;align-items:stretch;height:96px;padding-left:max(24px,calc((100vw - 1440px)/2 + 32px))}
+.logo{display:flex;align-items:center;flex:none;margin-right:auto}
+.logo img{height:46px;width:auto}
+.hd-main{display:flex;flex-direction:column;justify-content:center;gap:8px;padding-right:20px}
+.util{display:flex;align-items:center;justify-content:flex-end;gap:20px;font-size:13px;color:var(--sub)}
+.util a{display:inline-flex;align-items:center;gap:5px}
+.util a:hover{color:var(--green)}
+.fsize{display:flex;align-items:center;gap:4px}
+.fsize span{border:1px solid var(--line);border-radius:6px;padding:0 8px;font-size:12px;cursor:pointer}
+.fsize span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:var(--r-s);padding:4px 14px;width:200px;color:#aaa;font-size:12px}
+.gnav{display:flex;gap:26px;font-weight:700;font-size:15px;white-space:nowrap}
+.gnav a{position:relative;padding:4px 0}
+.gnav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:3px;background:var(--yellow);transform:scaleX(0);transition:.2s}
+.gnav a:hover::after{transform:scaleX(1)}
+.hd-tel{display:flex;flex-direction:column;justify-content:center;padding:0 22px;border-left:1px solid var(--line);line-height:1.3;white-space:nowrap}
+.hd-tel small{font-size:11px;color:var(--sub)}
+.hd-tel b{font-family:var(--maru);font-size:24px;color:var(--green-d);letter-spacing:.02em;display:flex;align-items:center;gap:6px}
+.hd-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:96px;font-size:12px;font-weight:700;border-left:1px solid var(--line)}
+.hd-btn .i{font-size:24px}
+.hd-btn.er{background:var(--red);color:var(--red-ink);border:0}
+.hd-btn.er:hover{background:var(--red-d)}
+.hd-btn.menu{display:none}
+
+/* ===== KV ===== */
+.kv{position:relative;background:var(--green-ll);overflow:hidden}
+
+.kv-in{position:relative;display:grid;grid-template-columns:minmax(520px,44%) 1fr;min-height:720px}
+.kv-txt{padding:64px 48px 56px max(24px,calc((100vw - 1440px)/2 + 32px));display:flex;flex-direction:column;justify-content:center}
+.kv h1{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--green-d);background:#fff;border-radius:var(--r-s);padding:5px 16px;align-self:flex-start;box-shadow:var(--shadow)}
+.kv h1::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--yellow)}
+.catch{font-family:var(--maru);font-size:50px;line-height:1.45;font-weight:700;margin:22px 0 16px;letter-spacing:.06em}
+.catch em{font-style:normal;color:var(--green)}
+.kv-sub{color:var(--sub);font-size:16px;margin-bottom:32px}
+.purpose{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.purpose a{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border-radius:var(--r);padding:18px 8px 16px;font-weight:700;font-size:14px;line-height:1.4;text-align:center;box-shadow:var(--shadow);border:2px solid transparent;transition:.2s}
+.purpose a:hover{border-color:var(--green);transform:translateY(-2px)}
+.purpose .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--green-l);color:var(--green);font-size:26px}
+.purpose a.er{background:var(--red);color:var(--red-ink)}
+.purpose a.er .ic{background:var(--red-ink);color:var(--red)}
+.purpose a.er:hover{border-color:var(--red-d)}
+/* KV写真タイル（角なし）。参考：武田総合病院。読込時に順番に開き、その後タイルの写真が1枚ずつ入れ替わる */
+.mosaic{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:4px}
+.mosaic figure{position:relative;overflow:hidden;background:var(--green-l);clip-path:inset(0 0 100% 0);animation:tileIn 1.1s cubic-bezier(.77,0,.18,1) forwards}
+.mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoomOut 7s ease-out both}
+.mosaic img.next{clip-path:inset(100% 0 0 0);animation:wipeUp 1.2s cubic-bezier(.77,0,.18,1) forwards,zoomOut 7s ease-out both}
+.mosaic .a{grid-row:span 2}
+.mosaic .b{grid-column:span 2}
+.mosaic .e{grid-column:span 2}
+.mosaic figure:nth-child(2){animation-delay:.15s}.mosaic figure:nth-child(3){animation-delay:.3s}.mosaic figure:nth-child(4){animation-delay:.45s}.mosaic figure:nth-child(5){animation-delay:.6s}.mosaic figure:nth-child(6){animation-delay:.75s}
+@keyframes tileIn{to{clip-path:inset(0 0 0 0)}}
+@keyframes wipeUp{to{clip-path:inset(0 0 0 0)}}
+@keyframes zoomOut{from{transform:scale(1.12)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.mosaic figure{animation:none;clip-path:none}.mosaic img,.mosaic img.next{animation:none;clip-path:none}}
+@media (prefers-reduced-motion:reduce){.mosaic figure{animation:none}}
+.kv-badge{position:absolute;left:calc(44% + 28px);bottom:96px;width:150px;height:150px;border-radius:50%;background:var(--red);color:var(--red-ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--maru);font-weight:700;line-height:1.3;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.18);z-index:2}
+.kv-badge small{font-size:12px}
+.kv-badge b{font-size:30px}
+.kv-badge span{font-size:13px}
+.kv-news{position:absolute;right:28px;bottom:28px;z-index:3;display:flex;gap:14px;align-items:center;background:#fff;border-radius:var(--r);padding:14px 18px;box-shadow:0 10px 30px rgba(0,0,0,.12);max-width:380px;font-size:14px;line-height:1.5}
+.kv-news .tag{flex:none;background:var(--green-d);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:var(--r-s)}
+.kv-news time{display:block;font-size:12px;color:var(--sub)}
+.kv-news b{font-weight:700}
+
+/* ===== 受付時間 ===== */
+.hours{position:relative;z-index:2;margin-top:-1px}
+.hours-card{background:#fff;border-radius:var(--r-l);box-shadow:0 10px 40px rgba(20,40,80,.08);padding:40px 44px;display:grid;grid-template-columns:1.25fr 1fr .85fr;gap:40px;margin-top:-56px;position:relative}
+.hours h2{font-size:24px;margin:0 0 16px}
+.htable{width:100%;border-collapse:separate;border-spacing:0;font-size:15px}
+.htable th,.htable td{padding:12px 14px;text-align:left;border-bottom:1px dashed var(--line)}
+.htable thead th{background:var(--green-ll);color:var(--green-d);font-size:13px;border:0}
+.htable thead th:first-child{border-radius:var(--r-s) 0 0 var(--r-s)}.htable thead th:last-child{border-radius:0 var(--r-s) var(--r-s) 0}
+.htable tbody th{font-family:var(--maru);color:var(--green-d)}
+.htable td b{font-family:var(--maru);font-size:20px}
+.hnote{font-size:14px;margin-top:14px;display:grid;gap:4px}
+.hnote div{display:flex;gap:10px}
+.hnote dt{flex:none;font-weight:700;font-size:12px;background:var(--cream2);border-radius:6px;padding:0 8px;height:24px;line-height:24px}
+.closed h3{font-size:17px;display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.closed h3 .i{color:var(--orange)}
+.closed li{display:grid;grid-template-columns:92px 1fr;gap:8px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.6}
+.closed li time{font-weight:700;color:var(--orange-d)}
+.closed .more{margin-top:12px}
+.hbtns{display:flex;flex-direction:column;gap:10px}
+.hbtns .btn{justify-content:flex-start;padding:14px 20px;border-radius:var(--r-s)}
+.hbtns .btn .arr{margin-left:auto}
+.hbtns .tel{margin-top:6px;background:var(--cream);border-radius:var(--r-s);padding:12px 16px;line-height:1.35}
+.hbtns .tel small{font-size:12px;color:var(--sub)}
+.hbtns .tel b{display:flex;align-items:center;gap:6px;font-family:var(--maru);font-size:24px;color:var(--green-d)}
+
+/* ===== 救急 ===== */
+.er-sec{background:linear-gradient(180deg,#fff 0,#fff 120px,var(--red-l) 120px)}
+.er-box{display:grid;grid-template-columns:1fr 1.05fr;background:#fff;border-radius:var(--r-l);overflow:hidden;box-shadow:var(--shadow)}
+.er-photo{position:relative;min-height:520px}
+.er-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.er-photo .lbl{position:absolute;left:24px;top:24px;background:var(--er-lbl);color:#fff;font-family:var(--maru);font-weight:700;padding:8px 18px;border-radius:var(--r-s);display:flex;align-items:center;gap:8px}
+.er-body{padding:56px 56px 52px}
+.er-body .en{color:var(--green-d)}
+.er-body .en::before{background:var(--green);box-shadow:0 0 0 4px var(--green-l)}
+.er-body p{margin-top:18px}
+.er-call{margin-top:26px;background:var(--red-l);border-radius:var(--r);padding:22px 26px}
+.er-call p{margin:0;font-weight:700;font-size:15px}
+.er-call a{display:flex;align-items:center;gap:12px;white-space:nowrap;font-family:var(--maru);font-size:44px;font-weight:700;color:var(--red-t);line-height:1.2;margin-top:4px;letter-spacing:.02em}
+.er-call a .i{font-size:36px}
+.er-call small{font-size:13px;color:var(--sub)}
+.er-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.er-facts div{border:2px solid var(--red-l);border-radius:var(--r-s);padding:12px 16px;line-height:1.5;font-size:13px;color:var(--sub)}
+.er-facts b{display:block;font-family:var(--maru);font-size:22px;color:var(--ink)}
+.er-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.er-links .btn{border-color:var(--green-d);color:var(--green-d)}
+.er-links .btn:hover{background:var(--green-l)}
+.er-links .btn.red{color:#fff}
+
+/* ===== よく見られている ===== */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.quick a{display:flex;align-items:center;gap:14px;background:var(--cream);border-radius:var(--r);padding:18px 20px;font-weight:700;transition:.2s;border:2px solid transparent}
+.quick a:hover{border-color:var(--yellow);background:#fff}
+.quick .ic{width:46px;height:46px;border-radius:var(--r-s);background:#fff;color:var(--orange);display:grid;place-items:center;font-size:24px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.quick .arr{margin-left:auto;color:var(--sub)}
+.kw{display:grid;grid-template-columns:420px 1fr;gap:28px;align-items:center;margin-top:28px;padding:22px 28px;border:2px dashed var(--line);border-radius:var(--r)}
+.kw form{display:flex;background:#fff;border:2px solid var(--green);border-radius:var(--r-s);overflow:hidden}
+.kw input{flex:1;border:0;padding:12px 20px;font:inherit;font-size:15px;outline:none;min-width:0}
+.kw button{border:0;background:var(--green-dd);color:#fff;padding:0 22px;font:inherit;font-weight:700;cursor:pointer}
+.kw-tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px}
+.kw-tags span{color:var(--sub);margin-right:4px}
+.kw-tags a{background:var(--green-ll);color:var(--green-d);padding:4px 14px;border-radius:var(--r-s);font-weight:500}
+.kw-tags a:hover{background:var(--green-l)}
+
+/* ===== 診療科 ===== */
+.dept-sec{background:var(--cream)}
+
+.dept-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.dept{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column}
+.dept:hover{transform:translateY(-4px)}
+.dept .ph{aspect-ratio:16/10;overflow:hidden;background:var(--green-l)}
+.dept .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.dept:hover .ph img{transform:scale(1.05)}
+.dept .ph.ill{display:grid;place-items:center;color:var(--green);font-size:56px;background:var(--green-ll)}
+.dept .body{padding:16px 18px 18px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.dept h3{font-size:18px}
+.dept small{display:block;font-size:12px;color:var(--sub);font-family:var(--sans);font-weight:400}
+.dept .arr{width:32px;height:32px;border-radius:50%;background:var(--green-l);color:var(--green);display:grid;place-items:center;flex:none}
+.dept.all{background:var(--green-dd);color:#fff;justify-content:center;align-items:center;text-align:center;padding:24px;gap:10px;font-family:var(--maru);font-weight:700;font-size:18px}
+.dept.all .arr{background:#fff}
+.dept-sub{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.tlist{background:#fff;border-radius:var(--r);padding:26px 28px}
+.tlist h3{font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.tlist h3::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--yellow)}
+.tlist ul{display:flex;flex-wrap:wrap;gap:8px}
+.tlist a{display:inline-block;border:1px solid var(--line);border-radius:var(--r-s);padding:5px 16px;font-size:14px;font-weight:500;transition:.2s}
+.tlist a:hover{border-color:var(--green);color:var(--green);background:var(--green-ll)}
+
+/* ===== 症状 ===== */
+.sym{display:grid;grid-template-columns:repeat(8,1fr);gap:16px}
+.sym a{text-align:center;font-weight:700;font-size:14px;line-height:1.4}
+.sym .c{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-family:var(--maru);font-size:34px;margin:0 auto 10px;width:100%;max-width:120px;background:#fff;color:var(--green-d);border:3px solid #fff;box-shadow:0 0 0 2px var(--ring);transition:.2s}
+.sym a:nth-child(even) .c{background:var(--green-ll);color:var(--green-d);box-shadow:0 0 0 2px var(--green-l)}
+.sym a:hover .c{transform:translateY(-4px) rotate(-4deg)}
+.sym-foot{display:flex;justify-content:center;margin-top:36px}
+
+/* ===== 整形外科 ===== */
+.ortho{background:var(--green-dd);color:#fff;overflow:hidden}
+
+.ortho .wrap{position:relative;z-index:1}
+.ortho .en{color:var(--yellow)}
+.ortho .en::before{box-shadow:0 0 0 4px rgba(255,255,255,.2)}
+.ortho-top{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.ortho .lead{color:rgba(255,255,255,.82)}
+.ortho-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ortho-nums div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:18px 16px;text-align:center;font-size:13px;line-height:1.5}
+.ortho-nums b{display:block;font-family:var(--maru);font-size:40px;color:var(--yellow);line-height:1.3}
+.ortho-nums b small{font-size:16px;margin-left:2px}
+.ortho-nums p{grid-column:1/-1;font-size:12px;color:rgba(255,255,255,.65);text-align:right}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.doc{background:#fff;color:var(--ink);border-radius:var(--r-l);overflow:hidden;display:flex;flex-direction:column}
+.doc .ph{background:var(--green-ll);position:relative;aspect-ratio:4/3}
+.doc .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.doc .ph.none{display:grid;place-items:center;color:var(--green);font-size:13px;text-align:center;line-height:1.6}
+.doc .ph.none .i{font-size:64px;display:block;margin:0 auto 4px;opacity:.6}
+.doc .body{padding:22px 24px 24px}
+.doc .area{display:inline-block;font-size:12px;font-weight:700;color:var(--green-d);background:var(--yellow-l);border-radius:var(--r-s);padding:1px 10px}
+.doc h3{font-size:22px;margin:8px 0 6px}
+.doc h3 small{font-size:12px;color:var(--sub);margin-left:6px;font-family:var(--sans);font-weight:500}
+.doc ul{font-size:13px;line-height:1.65;color:var(--sub)}
+.doc li{padding-left:12px;position:relative}
+.doc li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--green)}
+.ortho-foot{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;align-items:center}
+.ortho-foot .btn{border-color:#fff;color:#fff;background:transparent}
+.ortho-foot .btn:hover{background:rgba(255,255,255,.1)}
+.ortho-foot .btn.fill{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+.ortho-foot p{font-size:13px;color:rgba(255,255,255,.7);margin-left:8px}
+
+/* ===== 特長 ===== */
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.fcard{display:grid;grid-template-columns:44% 1fr;background:var(--cream);border-radius:var(--r-l);overflow:hidden;transition:.25s}
+.fcard:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.fcard .ph{position:relative;min-height:260px}
+.fcard .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fcard .no{position:absolute;left:16px;top:12px;font-family:var(--maru);font-weight:700;font-size:44px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.25);line-height:1}
+.fcard .body{padding:30px 28px 26px;display:flex;flex-direction:column}
+.fcard h3{font-size:21px}
+.fcard .k{display:inline-block;margin-top:10px;font-family:var(--maru);font-weight:700;color:var(--green-d);background:#fff;border-radius:var(--r-s);padding:4px 12px;font-size:14px;align-self:flex-start}
+.fcard .k b{font-size:22px;color:var(--green)}
+.fcard p{font-size:15px;margin-top:10px;color:var(--sub)}
+.fcard .more{margin-top:auto;padding-top:12px}
+
+/* ===== 役割 ===== */
+.role{background:var(--green-ll)}
+.role-in{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.cycle{position:relative;aspect-ratio:1;max-width:520px;margin:0 auto;width:100%}
+.cycle .ring{position:absolute;inset:12%;border-radius:50%;border:3px dashed var(--green-l)}
+.cycle .core{position:absolute;inset:32%;border-radius:50%;background:#fff;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--maru);font-weight:700;line-height:1.45}
+.cycle .core img{width:58%;margin-bottom:6px}
+.cycle .core span{font-size:13px;color:var(--sub)}
+.node{position:absolute;width:36%;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;font-family:var(--maru);font-weight:700;font-size:17px;line-height:1.35;box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.node small{font-size:12px;font-weight:500;opacity:.9;font-family:var(--sans)}
+.node .i{font-size:28px;margin-bottom:4px}
+.n1{left:32%;top:0;background:var(--red);color:var(--red-ink)}
+.n2{right:0;top:32%;background:var(--green-dd)}
+.n3{left:32%;bottom:0;background:var(--green-dd)}
+.n4{left:0;top:32%;background:var(--orange)}
+.role-stats{display:flex;gap:12px;margin-top:22px}
+.role-stats div{background:#fff;border-radius:var(--r-s);padding:12px 18px;box-shadow:var(--shadow);font-size:13px;color:var(--sub);line-height:1.5}
+.role-stats b{display:block;font-family:var(--maru);font-size:26px;color:var(--green-d)}
+.univ{margin-top:24px;background:#fff;border-radius:var(--r);padding:20px 24px;border:1px solid var(--line)}
+.univ h3{font-size:15px;margin-bottom:6px}
+.univ ul{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--sub)}
+.univ li::before{content:"・";color:var(--green)}
+.role .btns{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+
+/* ===== 健診 ===== */
+.ken{display:grid;grid-template-columns:1fr 1fr;border-radius:var(--r-l);overflow:hidden;background:var(--green-ll)}
+.ken .ph{position:relative;min-height:460px}
+.ken .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ken .body{padding:56px 56px 48px}
+.courses{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0}
+.courses a{background:#fff;border-radius:var(--r-s);padding:14px 16px;font-weight:700;display:flex;align-items:center;gap:10px;font-size:15px}
+.courses a .i{color:var(--orange);font-size:20px}
+.courses a small{display:block;font-size:12px;color:var(--sub);font-weight:400}
+.ken-info{font-size:14px;color:var(--sub)}
+.ken-info b{color:var(--ink);font-family:var(--maru);font-size:18px}
+.ken .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn.orange{background:var(--orange);border-color:var(--orange);color:#fff}
+.btn.orange:hover{background:var(--orange-d);border-color:var(--orange-d)}
+
+/* ===== 数字 ===== */
+.data-sec{background:var(--cream)}
+.data-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.tabs{display:flex;gap:8px;background:#fff;border-radius:var(--r-s);padding:6px}
+.tabs button{border:0;background:none;font:inherit;font-weight:700;font-size:14px;padding:8px 20px;border-radius:var(--r-s);cursor:pointer;color:var(--sub)}
+.tabs button[aria-selected=true]{background:var(--green-dd);color:#fff}
+.data{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dcard{background:#fff;border-radius:var(--r-l);padding:28px 24px;text-align:center;position:relative}
+.dcard .i{font-size:34px;color:var(--orange);margin:0 auto 6px}
+.dcard h3{font-size:15px;color:var(--sub);font-family:var(--sans);font-weight:700}
+.dcard b{display:block;font-family:var(--maru);font-size:52px;color:var(--green-d);line-height:1.2;letter-spacing:.02em}
+.dcard b small{font-size:18px;margin-left:4px;color:var(--ink)}
+.dcard p{font-size:12px;color:var(--sub)}
+.data-note{font-size:12px;color:var(--sub);margin-top:16px;text-align:right}
+
+/* ===== 医療機関 ===== */
+.pro{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{border:2px solid var(--green-l);border-radius:var(--r-l);padding:30px 28px;transition:.2s;display:flex;flex-direction:column}
+.pcard:hover{border-color:var(--green);background:var(--green-ll)}
+.pcard .ic{width:56px;height:56px;border-radius:var(--r-s);background:var(--green-dd);color:#fff;display:grid;place-items:center;font-size:28px;margin-bottom:14px}
+.pcard h3{font-size:20px}
+.pcard p{font-size:14px;color:var(--sub);margin:8px 0 14px}
+.pcard .more{margin-top:auto}
+.pro-tel{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;background:var(--green-ll);border-radius:var(--r);padding:18px 28px;font-size:14px}
+.pro-tel b{font-family:var(--maru);font-size:22px;color:var(--green-d)}
+
+/* ===== お知らせ ===== */
+.news-sec{background:var(--cream)}
+.news-in{display:grid;grid-template-columns:260px 1fr;gap:56px}
+.ncat{display:flex;flex-direction:column;gap:8px;margin-top:28px}
+.ncat button{text-align:left;border:0;background:#fff;font:inherit;font-weight:700;padding:12px 18px;border-radius:var(--r-s);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.ncat button[aria-selected=true]{background:var(--green-dd);color:#fff}
+.nlist{background:#fff;border-radius:var(--r-l);padding:12px 36px}
+.nlist li{border-bottom:1px dashed var(--line)}
+.nlist li:last-child{border:0}
+.nlist a{display:grid;grid-template-columns:100px 72px 1fr 20px;gap:16px;align-items:center;padding:20px 0}
+.nlist time{font-size:14px;color:var(--sub);font-weight:500}
+.nlist .cat{font-size:11px;font-weight:700;text-align:center;border-radius:var(--r-s);padding:2px 0}
+.cat.imp{background:var(--yellow);color:var(--yellow-ink)}
+.cat.all{background:var(--green-l);color:var(--green-d)}
+.cat.rec{background:var(--yellow-l);color:var(--orange-d)}
+.nlist .t{font-weight:500}
+.nlist a:hover .t{color:var(--green);text-decoration:underline}
+.nlist .i{color:var(--sub)}
+.news-in .btn{margin-top:24px}
+
+/* ===== メディア・スタッフ ===== */
+.media{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.mcard .ph{aspect-ratio:4/3;border-radius:var(--r-l);overflow:hidden;background:var(--green-l);position:relative}
+.mcard .ph img{width:100%;height:100%;object-fit:cover;object-position:top;transition:.4s}
+.mcard:hover .ph img{transform:scale(1.04)}
+.mcard .lbl{position:absolute;left:14px;top:14px;background:#fff;font-size:12px;font-weight:700;padding:3px 12px;border-radius:var(--r-s);color:var(--green-d)}
+.mcard h3{font-size:18px;margin-top:14px}
+.mcard p{font-size:13px;color:var(--sub)}
+
+/* ===== 病院について・アクセス ===== */
+.about-sec{background:linear-gradient(180deg,#fff 0,#fff 50%,var(--green-ll) 50%)}
+.about-in{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.about-card,.access-card{background:#fff;border-radius:var(--r-l);box-shadow:var(--shadow);padding:44px}
+.philo{font-family:var(--maru);font-weight:700;font-size:24px;line-height:1.6;margin:18px 0 6px;color:var(--green-d)}
+.philo-sub{font-size:14px;color:var(--sub)}
+.director{display:grid;grid-template-columns:150px 1fr;gap:22px;margin-top:26px;padding-top:26px;border-top:1px dashed var(--line);align-items:center}
+.director .ph{aspect-ratio:3/4;border-radius:var(--r);overflow:hidden;background:var(--green-l)}
+.director .ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.director small{font-size:13px;color:var(--sub)}
+.director h3{font-size:22px}
+.director p{font-size:14px;color:var(--sub);margin:6px 0 14px}
+.about-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.about-links a{font-size:14px;font-weight:700;background:var(--cream);border-radius:var(--r-s);padding:6px 16px}
+.addr{font-size:15px;margin:14px 0 18px;line-height:1.7}
+.addr b{font-family:var(--maru);font-size:22px;color:var(--green-d)}
+.route{display:grid;gap:12px}
+.route div{display:grid;grid-template-columns:64px 1fr;gap:14px;font-size:14px;line-height:1.7}
+.route dt{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--green-ll);color:var(--green-d);border-radius:var(--r-s);font-weight:700;font-size:12px;padding:8px 0;align-self:start}
+.route dt .i{font-size:22px}
+.map{margin:22px 0 18px;border-radius:var(--r);overflow:hidden;aspect-ratio:16/8;background:var(--cream2);position:relative}
+.map img{width:100%;height:100%;object-fit:cover}
+.access-card .btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* ===== 採用 ===== */
+.rec-in{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;align-items:center}
+.urgent{margin-top:20px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:var(--r);padding:18px 22px}
+.urgent b{display:inline-block;background:var(--green-d);color:#fff;font-size:12px;border-radius:var(--r-s);padding:1px 12px;margin-bottom:6px}
+.urgent p{font-weight:700;font-size:15px;line-height:1.7}
+.rec-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rcard .ph{aspect-ratio:3/4;border-radius:var(--r-l);overflow:hidden;position:relative}
+.rcard .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.rcard:hover .ph img{transform:scale(1.05)}
+.rcard .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,var(--ov))}
+.rcard h3{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;color:#fff;font-size:19px;display:flex;justify-content:space-between;align-items:center}
+
+/* ===== フッター ===== */
+.ft-bnr{background:var(--cream);padding:48px 0}
+.bnrs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.bnrs a{background:#fff;border-radius:var(--r);padding:18px 20px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:14px;line-height:1.5}
+.bnrs a .i{font-size:26px;color:var(--green);flex:none}
+.bnrs a small{display:block;font-size:12px;color:var(--sub);font-weight:400}
+footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40px;font-size:14px}
+.ft{display:grid;grid-template-columns:1fr 1.7fr;gap:56px}
+.ft-logo{display:inline-block;background:#fff;border-radius:var(--r-s);padding:10px 14px}
+.ft-logo img{height:40px;width:auto}
+.ft address{font-style:normal;margin-top:18px;line-height:1.9}
+.ft address b{font-family:var(--maru);font-size:24px;color:#fff}
+.ft-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.ft-nav h3{font-size:15px;color:#fff;margin-bottom:8px}
+.ft-nav li{font-size:13px;padding:3px 0}
+.ft-nav a:hover{color:var(--yellow)}
+.ft-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);font-size:12px}
+.ft-bottom ul{display:flex;gap:18px;flex-wrap:wrap}
+.pagetop{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;background:var(--green-dd);color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:var(--shadow);z-index:90}
+.sp-fix{display:none}
+
+/* ===== レスポンシブ ===== */
+@media (max-width:1280px){
+  .gnav{gap:18px;font-size:14px}
+  .search{display:none}
+  .hd-tel{display:none}
+}
+@media (max-width:1080px){
+  .gnav,.util{display:none}
+  .hd-btn.menu{display:flex}
+  .kv-in{grid-template-columns:1fr 1fr}
+  .catch{font-size:40px}
+  .kv-badge{display:none}
+}
+@media (max-width:860px){
+  body{font-size:15px}
+  .wrap{padding:0 16px}
+  .sec{padding:64px 0}
+  h2{font-size:25px}
+  .sec-head{margin-bottom:28px}
+  .alert{font-size:13px}
+  .alert .wrap{align-items:flex-start}
+  .hd-in{height:64px;padding-left:16px}
+  .logo img{height:34px}
+  .hd-main{display:none}
+  .hd-btn{width:64px;font-size:10px}
+  .hd-btn .i{font-size:20px}
+  .hd-btn.acc{display:none}
+  .kv-in{grid-template-columns:1fr;min-height:0}
+  .mosaic{order:-1;height:300px;padding:8px;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr}
+  .mosaic .b,.mosaic .e{grid-column:auto}
+  .mosaic figure:nth-child(n+4){display:none}
+  .kv-txt{padding:24px 16px 40px}
+  .catch{font-size:31px;margin:16px 0 10px}
+  .kv-sub{font-size:14px;margin-bottom:22px}
+  .purpose{grid-template-columns:repeat(2,1fr);gap:10px}
+  .purpose a{flex-direction:row;justify-content:flex-start;padding:12px;font-size:13px;text-align:left}
+  .purpose .ic{width:40px;height:40px;font-size:20px;flex:none}
+  .kv-news{position:static;margin:0 16px 24px;max-width:none}
+  .hours-card{grid-template-columns:1fr;padding:28px 20px;gap:28px;margin-top:0}
+  .er-sec{background:var(--red-l)}
+  .er-box,.ken,.role-in,.about-in,.rec-in,.ortho-top,.news-in,.ft,.dept-sub{grid-template-columns:1fr}
+  .er-photo,.ken .ph{min-height:220px}
+  .er-body,.ken .body{padding:32px 20px}
+  .er-call{padding:18px}
+  .er-call a{font-size:30px;white-space:nowrap}
+  .er-call a .i{font-size:26px}
+  .er-facts{grid-template-columns:1fr}
+  .er-facts b{font-size:19px}
+  .pagetop{display:none}
+  .quick{grid-template-columns:1fr 1fr;gap:10px}
+  .quick a{padding:12px;gap:10px;font-size:14px;line-height:1.4}
+  .quick .ic{width:38px;height:38px;font-size:20px}
+  .quick .arr{display:none}
+  .kw{grid-template-columns:1fr;padding:18px}
+  .dept-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .dept .body{padding:12px}
+  .dept h3{font-size:15px}
+  .dept .arr{display:none}
+  .sym{grid-template-columns:repeat(4,1fr);gap:12px 10px}
+  .sym .c{font-size:24px}
+  .sym a{font-size:12px}
+  .ortho-nums b{font-size:30px}
+  .docs{grid-template-columns:1fr;gap:14px;margin-top:32px}
+  .doc{display:grid;grid-template-columns:120px 1fr}
+  .doc .ph{aspect-ratio:auto;min-height:170px}
+  .doc .body{padding:16px}
+  .feat{grid-template-columns:1fr;gap:16px}
+  .fcard{grid-template-columns:1fr}
+  .fcard .ph{min-height:190px}
+  .fcard .body{padding:22px 20px}
+  .cycle{max-width:340px}
+  .node{font-size:14px}
+  .node .i{font-size:20px}
+  .courses{grid-template-columns:1fr}
+  .data{grid-template-columns:1fr 1fr;gap:10px}
+  .dcard{padding:18px 10px}
+  .dcard b{font-size:34px}
+  .pro{grid-template-columns:1fr}
+  .nlist{padding:4px 18px}
+  .nlist a{grid-template-columns:auto 1fr;gap:4px 10px}
+  .nlist .cat{padding:2px 10px;justify-self:start}
+  .nlist .t{grid-column:1/-1}
+  .nlist .i{display:none}
+  .ncat{flex-direction:row;flex-wrap:wrap;margin-top:16px}
+  .ncat button{padding:8px 14px;font-size:14px}
+  .media{grid-template-columns:1fr}
+  .about-card,.access-card{padding:28px 20px}
+  .director{grid-template-columns:110px 1fr}
+  .rec-cards{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .rcard h3{font-size:14px;left:10px;bottom:10px}
+  .rcard h3 .i{display:none}
+  .bnrs{grid-template-columns:1fr 1fr}
+  .ft-nav{grid-template-columns:1fr 1fr}
+  footer{padding-bottom:110px}
+  .pagetop{bottom:84px}
+  .sp-fix{display:grid;grid-template-columns:1.3fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:120;background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.1)}
+  .sp-fix a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:9px 4px;font-size:12px;font-weight:700;line-height:1.3}
+  .sp-fix a .i{font-size:22px;color:var(--green)}
+  .sp-fix a.er{background:var(--red);color:var(--red-ink)}
+  .sp-fix a.er .i{color:#fff}
+}
+</style>
+</head>
+<body>
+
+<!-- アイコン定義 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 6v13M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11" r="2"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h4"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13M9 21v-5h6v5M12 8v5M9.5 10.5h5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2A5 5 0 0 1 21 19"/></symbol>
+  <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 11v5"/></symbol>
+  <symbol id="i-syringe" viewBox="0 0 24 24"><path d="M18 2l4 4M20 4L9 15M15 5l4 4M9 15l-4 4M7 11l6 6M3 21l2-2"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 10h16M7 20v-3M17 20v-3"/><circle cx="8" cy="13.5" r=".8"/><circle cx="16" cy="13.5" r=".8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20z"/><path d="M8 12h2l1-2 2 4 1-2h2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-amb" viewBox="0 0 24 24"><path d="M2 17V8a1 1 0 0 1 1-1h11v10M14 10h4l3 3.5V17h-2M9 17h6"/><path d="M7 9.5v4M5 11.5h4"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10h14M8 21l2-4M16 21l-2-4"/><circle cx="9" cy="13.5" r=".8"/><circle cx="15" cy="13.5" r=".8"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16v-4l2-5h12l2 5v4zM4 16v3M20 16v3M4 12h16"/><circle cx="7.5" cy="14" r=".8"/><circle cx="16.5" cy="14" r=".8"/></symbol>
+  <symbol id="i-scope" viewBox="0 0 24 24"><path d="M4 20c0-6 3-8 7-8h3a4 4 0 0 0 0-8h-2"/><circle cx="12" cy="4" r="1.5"/><path d="M4 20h4"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+  <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="M10 21l2-6-3-3 2-5 3 3 3 1M7 12l2-4M14 15l2 6"/></symbol>
+  <symbol id="i-bubble" viewBox="0 0 24 24"><circle cx="9" cy="14" r="5"/><circle cx="16.5" cy="7.5" r="3.5"/><circle cx="18" cy="16" r="2"/></symbol>
+  <symbol id="i-bone" viewBox="0 0 24 24"><path d="M8 5.5a2.5 2.5 0 1 0-3 3l9.5 9.5a2.5 2.5 0 1 0 3 3 2.5 2.5 0 1 0 3-3 2.5 2.5 0 1 0-3-3L8 5.5"/></symbol>
+  <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"/><path d="M10 9a2 2 0 0 1 4 0c0 1.5-2 2-2 3"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5a2 2 0 0 1 2-2h6v17H5a2 2 0 0 0-2 2zM21 5a2 2 0 0 0-2-2h-6v17h6a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-5h4v5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></symbol>
+</svg>
+
+<!-- 重要なお知らせ帯（緊急時のみ表示） -->
+<div class="alert" role="region" aria-label="重要なお知らせ">
+  <div class="wrap"><b>重要</b><a href="#">≪心臓血管外科≫2026年12月末をもって診療を終了いたします</a></div>
+</div>
+
+<!-- ヘッダー -->
+<header class="hd">
+  <div class="hd-in">
+    <a class="logo" href="/"><img src="https://ocgh.jp/wp-content/themes/original/cmn/images/logo.png" alt="医療法人ヘブロン会 大宮中央総合病院" width="353" height="88"></a>
+    <div class="hd-main">
+      <div class="util">
+        <a href="/access/"><svg class="i"><use href="#i-pin"/></svg>アクセス</a>
+        <a href="/contact/"><svg class="i"><use href="#i-mail"/></svg>お問い合わせ</a>
+        <a href="/recruit/"><svg class="i"><use href="#i-people"/></svg>採用情報</a>
+        <div class="fsize">文字サイズ <span class="on">標準</span><span>大</span></div>
+        <div class="search"><svg class="i"><use href="#i-search"/></svg>サイト内検索</div>
+      </div>
+      <nav aria-label="グローバルナビゲーション">
+        <ul class="gnav">
+          <li><a href="/guide/">受診される方へ</a></li>
+          <li><a href="/admission/">入院・面会</a></li>
+          <li><a href="/clinical_department/">診療科・部門</a></li>
+          <li><a href="/emergency/">救急</a></li>
+          <li><a href="/kenshin/">健診・人間ドック</a></li>
+          <li><a href="/professionals/">医療機関の方へ</a></li>
+          <li><a href="/about/">病院について</a></li>
+        </ul>
+      </nav>
+    </div>
+    <a class="hd-tel" href="tel:0486632501"><small>代表電話</small><b><svg class="i"><use href="#i-phone"/></svg>048-663-2501</b></a>
+    <a class="hd-btn acc" href="/access/"><svg class="i"><use href="#i-pin"/></svg>アクセス</a>
+    <a class="hd-btn er" href="/emergency/"><svg class="i"><use href="#i-amb"/></svg>24時間<br>救急外来</a>
+    <a class="hd-btn menu" href="#"><svg class="i"><use href="#i-menu"/></svg>MENU</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== KV ===== -->
+<section class="kv" aria-labelledby="kv-h1">
+  <div class="kv-in">
+    <div class="kv-txt">
+      <h1 id="kv-h1">さいたま市北区の総合病院 大宮中央総合病院</h1>
+      <p class="catch">24時間365日、<br><em>地域の救急</em>を<br>受け入れる。</p>
+      <p class="kv-sub">救急から回復期リハビリ、そして在宅まで。<br>北区・大宮の暮らしを、255床の総合病院が支えます。</p>
+      <nav class="purpose" aria-label="目的別の入口">
+        <a href="/guide/"><span class="ic"><svg class="i"><use href="#i-steth"/></svg></span>受診される方へ</a>
+        <a href="/admission/"><span class="ic"><svg class="i"><use href="#i-bed"/></svg></span>入院・面会<br>される方へ</a>
+        <a class="er" href="/emergency/"><span class="ic"><svg class="i"><use href="#i-moon"/></svg></span>夜間・休日の<br>受診</a>
+        <a href="/symptoms/"><span class="ic"><svg class="i"><use href="#i-search"/></svg></span>症状から探す</a>
+        <a href="/kenshin/"><span class="ic"><svg class="i"><use href="#i-clip"/></svg></span>健診・<br>人間ドック</a>
+        <a href="/professionals/"><span class="ic"><svg class="i"><use href="#i-build"/></svg></span>医療機関・<br>救急隊の方へ</a>
+      </nav>
+    </div>
+    <div class="mosaic">
+      <figure class="a"><img src="https://ocgh.jp/wp-content/uploads/shinryou/takadadrhp.jpg" alt="笑顔で診察室に座る整形外科の医師" width="600" height="800" fetchpriority="high"></figure>
+      <figure class="b"><img src="https://ocgh.jp/wp-content/uploads/riha/riha02.jpg" alt="患者さんの歩行を支えるリハビリスタッフ" width="800" height="500"></figure>
+      <figure><img src="https://ocgh.jp/wp-content/uploads/naisikyou/top1.png" alt="内視鏡検査の準備をするスタッフ" width="500" height="500"></figure>
+      <figure><img src="https://ocgh.jp/wp-content/uploads/riha/riha04.jpg" alt="カードを使ったリハビリの様子" width="500" height="500"></figure>
+      <figure class="e"><img src="https://ocgh.jp/wp-content/uploads/riha/riha01a.jpg" alt="カンファレンスをするスタッフ" width="800" height="500"></figure>
+      <figure><img src="https://ocgh.jp/wp-content/uploads/riha/riha03.jpg" alt="患者さんに寄り添う看護師" width="500" height="500"></figure>
+    </div>
+  </div>
+  <div class="kv-badge" aria-hidden="true"><small>救急車受入</small><b>5,000</b><span>台以上／年</span></div>
+  <a class="kv-news" href="#"><span class="tag">お知らせ</span><span><time datetime="2026-10-21">2026.10.21</time><b>≪整形外科≫外来診療枠変更のおしらせ</b></span></a>
+</section>
+
+<!-- ===== 外来受付時間・休診情報 ===== -->
+<section class="hours" aria-labelledby="h-hours">
+  <div class="wrap">
+    <div class="hours-card">
+      <div>
+        <h2 id="h-hours">外来受付時間・休診情報</h2>
+        <table class="htable">
+          <thead><tr><th scope="col"></th><th scope="col">受付時間</th><th scope="col">診療開始</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">午前</th><td><b>8:00〜11:30</b></td><td>9:00〜</td></tr>
+            <tr><th scope="row">午後</th><td><b>12:00〜16:30</b></td><td>13:30〜</td></tr>
+          </tbody>
+        </table>
+        <dl class="hnote">
+          <div><dt>休診日</dt><dd>土曜午後・日曜・祝日・年末年始<span class="tmp">※要確定</span></dd></div>
+          <div><dt>面会</dt><dd>13:00〜19:00（土日祝も同じ）</dd></div>
+        </dl>
+      </div>
+      <div class="closed">
+        <h3><svg class="i"><use href="#i-bell"/></svg>今週の休診・代診</h3>
+        <ul>
+          <li><time datetime="2026-11-21">11/21（土）</time><span>整形外科 早川医師 休診<br>（代診：細谷医師）</span></li>
+          <li><time datetime="2026-11-24">11/24（火）</time><span>○○科 ○○医師 休診<span class="tmp">※自動表示</span></span></li>
+          <li><time datetime="2026-11-26">11/26（木）</time><span>○○科 ○○医師 午後休診</span></li>
+        </ul>
+        <a class="more" href="/guide/closed/">休診・代診のお知らせ一覧<svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="hbtns">
+        <a class="btn fill" href="/guide/schedule/"><svg class="i"><use href="#i-cal"/></svg>外来担当医表<svg class="i arr"><use href="#i-arrow"/></svg></a>
+        <a class="btn" href="/guide/closed/"><svg class="i"><use href="#i-bell"/></svg>休診・代診<svg class="i arr"><use href="#i-arrow"/></svg></a>
+        <a class="btn" href="#"><svg class="i"><use href="#i-doc"/></svg>マイナ在宅受付WEB<svg class="i arr"><use href="#i-arrow"/></svg></a>
+        <a class="tel" href="tel:0486632501"><small>お電話でのお問い合わせ（代表）</small><b><svg class="i"><use href="#i-phone"/></svg>048-663-2501</b></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 救急 ===== -->
+<section class="sec er-sec" id="emergency" aria-labelledby="h-er">
+  <div class="wrap">
+    <div class="er-box">
+      <div class="er-photo">
+        <img src="https://ocgh.jp/wp-content/uploads/dr/kaneko2.jpg" alt="救急総合医療センターの医師" width="800" height="900" loading="lazy">
+        <span class="lbl"><svg class="i"><use href="#i-amb"/></svg>救急総合医療センター</span>
+      </div>
+      <div class="er-body">
+        <span class="en">EMERGENCY</span>
+        <h2 id="h-er">24時間365日の救急受入</h2>
+        <p>当院は二次救急指定病院として、24時間365日、救急車と急な病気・けがの患者さんを受け入れています。夜間・休日も内科・外科・整形外科の医師が当直し、救急総合医療センターで初期診療から入院・手術まで対応します。</p>
+        <div class="er-call">
+          <p>夜間・休日に受診される方は、来院前にお電話ください</p>
+          <a href="tel:0486632501"><svg class="i"><use href="#i-phone"/></svg>048-663-2501</a>
+          <small>24時間受付／時間外は保証金をお預かりします</small>
+        </div>
+        <div class="er-facts">
+          <div>救急車の受入<b>年間5,000台以上</b></div>
+          <div>令和6年度<b>救急医療功労医療機関</b></div>
+        </div>
+        <div class="er-links">
+          <a class="btn red" href="/emergency/">夜間・休日の受診<svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="btn" href="/emergency/center/">救急総合医療センター</a>
+          <a class="btn" href="/professionals/ems/">救急隊の皆様へ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== よく見られているページ ===== -->
+<section class="sec" aria-labelledby="h-quick">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">QUICK LINKS</span><h2 id="h-quick">よく見られているページ</h2></div>
+    <ul class="quick">
+      <li><a href="/guide/schedule/"><span class="ic"><svg class="i"><use href="#i-cal"/></svg></span>外来担当医表<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/admission/visit/"><span class="ic"><svg class="i"><use href="#i-people"/></svg></span>面会<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/fever/"><span class="ic"><svg class="i"><use href="#i-thermo"/></svg></span>発熱外来<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/vaccination/"><span class="ic"><svg class="i"><use href="#i-syringe"/></svg></span>予防接種<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/certificate/"><span class="ic"><svg class="i"><use href="#i-doc"/></svg></span>診断書・証明書<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/shuttle/"><span class="ic"><svg class="i"><use href="#i-bus"/></svg></span>透析の送迎<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/access/"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span>アクセス・駐車場<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/kenshin/reserve/"><span class="ic"><svg class="i"><use href="#i-clip"/></svg></span>人間ドックの予約<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+    </ul>
+    <div class="kw">
+      <form role="search" action="/" onsubmit="return false"><label class="visually-hidden" for="q">サイト内検索</label><input id="q" type="search" placeholder="キーワードで探す（例：骨折、胃カメラ）"><button type="submit">検索</button></form>
+      <div class="kw-tags"><span>よく検索されるキーワード</span><a href="#">外来担当医表</a><a href="#">面会時間</a><a href="#">駐車場</a><a href="#">人間ドック</a><a href="#">診断書</a><a href="#">発熱外来</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 診療科・専門外来 ===== -->
+<section class="sec dept-sec" aria-labelledby="h-dept">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">DEPARTMENTS</span><h2 id="h-dept">診療科・専門外来</h2><p class="lead">23の診療科と専門外来で、地域の皆さまの「困った」に対応します。どの科か迷うときは、総合内科へご相談ください。</p></div>
+    <div class="dept-grid">
+      <a class="dept" href="/orthopedics/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/riha/riha03.jpg" alt="整形外科の診療の様子" loading="lazy" width="600" height="375"></div><div class="body"><h3>整形外科<small>骨折・関節・脊椎</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/general_internal/"><div class="ph ill"><svg class="i"><use href="#i-steth"/></svg></div><div class="body"><h3>総合内科<small>何科か迷ったら</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/emergency/center/"><div class="ph ill" style="color:var(--green-d);background:var(--green-ll)"><svg class="i"><use href="#i-amb"/></svg></div><div class="body"><h3>救急総合医療センター<small>24時間365日</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/endoscopy/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/naisikyou/center1.png" alt="内視鏡センターの検査の様子" loading="lazy" width="600" height="375"></div><div class="body"><h3>内視鏡センター<small>胃カメラ・大腸カメラ</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/surgery/"><div class="ph ill"><svg class="i"><use href="#i-heart"/></svg></div><div class="body"><h3>外科<small>消化器・一般外科</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/plastic_surgery/"><div class="ph ill"><svg class="i"><use href="#i-drop"/></svg></div><div class="body"><h3>形成外科<small>けが・やけど・傷あと</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/ent/"><div class="ph ill"><svg class="i"><use href="#i-ear"/></svg></div><div class="body"><h3>耳鼻咽喉科<small>副鼻腔炎・めまい</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept all" href="/clinical_department/">診療科一覧を見る<span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+    </div>
+    <div class="dept-sub">
+      <div class="tlist">
+        <h3>そのほかの診療科</h3>
+        <ul><li><a href="#">泌尿器科</a></li><li><a href="#">腎臓内科</a></li><li><a href="#">消化器内科</a></li><li><a href="#">糖尿病・内分泌内科</a></li><li><a href="#">呼吸器内科</a></li><li><a href="#">循環器内科</a></li><li><a href="#">リウマチ膠原病内科</a></li><li><a href="#">脳神経内科</a></li><li><a href="#">脳神経外科</a></li><li><a href="#">麻酔科</a></li><li><a href="#">放射線科</a></li></ul>
+      </div>
+      <div class="tlist">
+        <h3>専門外来</h3>
+        <ul><li><a href="#">脊椎外来</a></li><li><a href="#">睡眠時無呼吸症候群（SAS）外来</a></li><li><a href="#">副鼻腔炎外来</a></li><li><a href="#">男性更年期障害外来</a></li><li><a href="#">もの忘れ・認知症・頭痛・めまい外来</a></li><li><a href="#">VAシャント外来</a></li><li><a href="#">心臓リハビリ外来</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 症状から探す ===== -->
+<section class="sec" aria-labelledby="h-sym">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">SYMPTOMS</span><h2 id="h-sym">症状から探す</h2><p class="lead">どの科を受診すればよいか迷ったら、気になるところから探してみてください。</p></div>
+    <ul class="sym">
+      <li><a href="#"><span class="c" aria-hidden="true">頭</span>頭痛・めまい</a></li>
+      <li><a href="#"><span class="c" aria-hidden="true">耳</span>耳・鼻・のど</a></li>
+      <li><a href="#"><span class="c" aria-hidden="true">胸</span>胸の痛み・息切れ</a></li>
+      <li><a href="#"><span class="c" aria-hidden="true">腹</span>お腹・胃腸</a></li>
+      <li><a href="#"><span class="c" aria-hidden="true">腰</span>腰・背中の痛み</a></li>
+      <li><a href="#"><span class="c" aria-hidden="true">膝</span>肩・ひざ・関節</a></li>
+      <li><a href="#"><span class="c" aria-hidden="true">傷</span>けが・やけど</a></li>
+      <li><a href="#"><span class="c" aria-hidden="true">診</span>健診で異常</a></li>
+    </ul>
+    <div class="sym-foot"><a class="btn" href="/symptoms_guide/">症状から診療科を探す<svg class="i"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ===== 整形外科の専門医 ===== -->
+<section class="sec ortho" aria-labelledby="h-ortho">
+  <div class="wrap">
+    <div class="ortho-top">
+      <div>
+        <span class="en">ORTHOPEDICS</span>
+        <h2 id="h-ortho">骨折・関節・背骨の痛みは、<br>整形外科の専門医へ</h2>
+        <p class="lead">骨折などのけがから、股関節・ひざの人工関節、背骨（脊椎）の病気、スポーツによるけがまで。大学病院で診療と教育に携わってきた医師を含む整形外科専門医が、手術からリハビリまで一貫して担当します。</p>
+      </div>
+      <div class="ortho-nums">
+        <div>整形外科の手術<b>670<small>件</small></b></div>
+        <div>骨折の手術<b>416<small>件</small></b></div>
+        <div>人工股関節<b>180<small>件</small></b></div>
+        <p>令和7年度（2025年度）実績</p>
+      </div>
+    </div>
+    <div class="docs">
+      <article class="doc">
+        <div class="ph none"><span><svg class="i"><use href="#i-people"/></svg>写真撮影予定</span></div>
+        <div class="body">
+          <span class="area">脊椎・脊髄外科</span>
+          <h3>曽雌 茂<small>医師</small></h3>
+          <ul><li>元 東京慈恵会医科大学 整形外科学講座 教授</li><li>元 同附属柏病院 副院長</li><li>日本整形外科学会 整形外科専門医</li></ul>
+        </div>
+      </article>
+      <article class="doc">
+        <div class="ph"><img src="https://ocgh.jp/wp-content/uploads/dr/haraguchi.jpg" alt="原口 直樹 医師" loading="lazy" width="300" height="400"></div>
+        <div class="body">
+          <span class="area">足の外科</span>
+          <h3>原口 直樹<small>医師</small></h3>
+          <ul><li>聖マリアンナ医科大学病院 整形外科 主任教授</li><li>日本足の外科学会 足の外科認定医</li><li>日本整形外科学会 整形外科専門医</li></ul>
+        </div>
+      </article>
+      <article class="doc">
+        <div class="ph"><img src="https://ocgh.jp/wp-content/uploads/shinryou/takadadrhp.jpg" alt="高田 和孝 整形外科部長" loading="lazy" width="300" height="400"></div>
+        <div class="body">
+          <span class="area">股関節外科・スポーツ</span>
+          <h3>高田 和孝<small>整形外科部長</small></h3>
+          <ul><li>日本整形外科学会 整形外科専門医</li><li>日本人工関節学会 認定医</li><li>日本整形外科学会 認定スポーツ医</li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="ortho-foot">
+      <a class="btn fill" href="/orthopedics/">整形外科のご案内<svg class="i"><use href="#i-arrow"/></svg></a>
+      <a class="btn" href="/spine/">脊椎外来</a>
+      <a class="btn" href="/orthopedics/#doctors">医師紹介</a>
+      <p>※16歳未満の方は、事前にお電話でお問い合わせください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 特長 ===== -->
+<section class="sec" aria-labelledby="h-feat">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">FEATURES</span><h2 id="h-feat">大宮中央総合病院の特長</h2><p class="lead">検査から治療、透析、リハビリまで。ひとつの病院で続けて受けられる体制を整えています。</p></div>
+    <div class="feat">
+      <a class="fcard" href="/endoscopy/">
+        <div class="ph"><img src="https://ocgh.jp/wp-content/uploads/naisikyou/top1.png" alt="内視鏡センターのスタッフ" loading="lazy" width="500" height="400"><span class="no">01</span></div>
+        <div class="body"><h3>内視鏡センター</h3><span class="k">年間 <b>4,463</b>件<small>（2025年度）</small></span><p>胃カメラ・大腸カメラに対応。鎮静剤を使った検査や、鼻から入れる胃カメラも選べます。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="fcard" href="/dialysis/">
+        <div class="ph"><img src="https://ocgh.jp/wp-content/uploads/tsuyomi/touseki.png" alt="透析センターの様子" loading="lazy" width="500" height="400"><span class="no">02</span></div>
+        <div class="body"><h3>透析センター</h3><span class="k">透析装置 <b>50</b>台</span><p>夜間・休日の緊急透析にも対応。外来・入院・旅行透析のほか、送迎も行っています。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="fcard" href="/rehabilitation/">
+        <div class="ph"><img src="https://ocgh.jp/wp-content/uploads/riha/riha01a.jpg" alt="回復期リハビリテーション病棟のスタッフ" loading="lazy" width="500" height="400"><span class="no">03</span></div>
+        <div class="body"><h3>回復期リハビリテーション病棟</h3><span class="k"><b>47</b>床・1日最大3時間</span><p>骨折や脳の病気の治療後、ご自宅での暮らしに戻るためのリハビリを行います。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="fcard" href="/hbo/">
+        <div class="ph"><img src="https://ocgh.jp/wp-content/uploads/touseki/touseki_01.jpg" alt="高気圧酸素治療装置" loading="lazy" width="500" height="400" style="object-fit:contain;background:#f4f4f2"><span class="no" style="color:var(--green)">04</span></div>
+        <div class="body"><h3>高気圧酸素治療</h3><span class="k">治療装置 <b>2</b>台</span><p>高い気圧の中で酸素を取り込み、けがの回復や血流の改善など、さまざまな治療に活用しています。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 地域における役割 ===== -->
+<section class="sec role" aria-labelledby="h-role">
+  <div class="wrap role-in">
+    <div>
+      <span class="en">OUR ROLE</span>
+      <h2 id="h-role">地域における<br>大宮中央総合病院の役割</h2>
+      <p class="lead">救急で運ばれた方の治療から、回復期のリハビリ、療養、そしてご自宅での暮らしまで。大学病院や地域のクリニックと連携しながら、切れ目のない医療をお届けします。</p>
+      <div class="role-stats">
+        <div>紹介率<b>60.1%</b></div>
+        <div>在宅復帰率<b>88.5%</b></div>
+        <div style="align-self:end;box-shadow:none;background:none;padding:0 0 4px">2024年度</div>
+      </div>
+      <div class="univ">
+        <h3>連携大学病院</h3>
+        <ul><li>自治医科大学附属さいたま医療センター</li><li>昭和医科大学病院</li><li>獨協医科大学埼玉医療センター</li><li>埼玉医科大学病院</li><li>東京慈恵会医科大学附属病院</li></ul>
+      </div>
+      <div class="btns"><a class="btn fill" href="/about/">病院について<svg class="i"><use href="#i-arrow"/></svg></a><a class="btn" href="/professionals/transfer/">転院のご相談</a></div>
+    </div>
+    <div class="cycle" role="img" aria-label="救急・急性期から回復期リハビリ、療養、在宅までを一つの病院と関連施設で支える図">
+      <div class="ring"></div>
+      <div class="core"><img src="https://ocgh.jp/wp-content/themes/original/cmn/images/logo.png" alt="" width="353" height="88"><span>許可病床 255床</span></div>
+      <div class="node n1"><svg class="i"><use href="#i-amb"/></svg><span>救急・急性期</span><small>一般病床165床</small></div>
+      <div class="node n2"><svg class="i"><use href="#i-walk"/></svg><span>回復期<br>リハビリ</span><small>47床</small></div>
+      <div class="node n3"><svg class="i"><use href="#i-bed"/></svg><span>療養</span><small>43床</small></div>
+      <div class="node n4"><svg class="i"><use href="#i-home"/></svg><span>在宅</span><small>訪問看護・看多機</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 人間ドック・健康診断 ===== -->
+<section class="sec" aria-labelledby="h-ken">
+  <div class="wrap">
+    <div class="ken">
+      <div class="ph"><img src="https://ocgh.jp/wp-content/uploads/naisikyou/center1.png" alt="健診センターの検査の様子" loading="lazy" width="700" height="600"></div>
+      <div class="body">
+        <span class="en">HEALTH CHECKUP</span>
+        <h2 id="h-ken">人間ドック・健康診断</h2>
+        <p class="lead" style="color:var(--ink)">胃カメラや脳MRI、女性向けのコースまで。お仕事帰りにも受けやすい午後のコースもご用意しています。</p>
+        <div class="courses">
+          <a href="#"><svg class="i"><use href="#i-clip"/></svg><span>人間ドック<small>胃カメラ・CT・腫瘍マーカー</small></span></a>
+          <a href="#"><svg class="i"><use href="#i-heart"/></svg><span>レディースドック<small>女性向けのコース</small></span></a>
+          <a href="#"><svg class="i"><use href="#i-bubble"/></svg><span>脳ドック<small>MRI・MRA・認知症リスク</small></span></a>
+          <a href="#"><svg class="i"><use href="#i-cal"/></svg><span>午後限定コース<small>CT・脳検査ほか</small></span></a>
+        </div>
+        <p class="ken-info">受付 平日 8:30〜17:00／土曜 8:30〜12:00<br>健診センター直通 <b>048-653-5266</b></p>
+        <div class="btns"><a class="btn orange" href="/kenshin/reserve/">WEBで予約する<svg class="i"><use href="#i-arrow"/></svg></a><a class="btn" href="/kenshin/">コース・料金</a><a class="btn" href="/kenshin/company/">企業ご担当者さまへ</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 数字で見る ===== -->
+<section class="sec data-sec" aria-labelledby="h-data">
+  <div class="wrap">
+    <div class="data-head">
+      <div><span class="en">DATA</span><h2 id="h-data">数字で見る大宮中央総合病院</h2></div>
+      <div class="tabs" role="tablist"><button role="tab" aria-selected="true">2025年度</button><button role="tab" aria-selected="false">2024年度</button><button role="tab" aria-selected="false">2023年度</button></div>
+    </div>
+    <div class="data">
+      <div class="dcard"><svg class="i"><use href="#i-amb"/></svg><h3>救急車の受入</h3><b>5,000<small>台以上</small></b><p>年間</p></div>
+      <div class="dcard"><svg class="i"><use href="#i-scope"/></svg><h3>内視鏡検査</h3><b>4,463<small>件</small></b><p>2025年度</p></div>
+      <div class="dcard"><svg class="i"><use href="#i-bone"/></svg><h3>整形外科の手術</h3><b>670<small>件</small></b><p>2025年度</p></div>
+      <div class="dcard"><svg class="i"><use href="#i-bed"/></svg><h3>病床数</h3><b>255<small>床</small></b><p>一般165・回復期リハ47・療養43</p></div>
+      <div class="dcard"><svg class="i"><use href="#i-drop"/></svg><h3>透析装置</h3><b>50<small>台</small></b><p>夜間・休日の緊急透析にも対応</p></div>
+      <div class="dcard"><svg class="i"><use href="#i-people"/></svg><h3>職員数</h3><b>498<small>人</small></b><p>パートを含む</p></div>
+    </div>
+    <p class="data-note">※数値は病院公表資料より。最新値に更新予定 <a class="more" href="/about/results/" style="margin-left:12px">診療実績を見る<svg class="i"><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ===== 医療機関・救急隊の皆様へ ===== -->
+<section class="sec" aria-labelledby="h-pro">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">FOR PROFESSIONALS</span><h2 id="h-pro">医療機関・救急隊の皆様へ</h2></div>
+    <div class="pro">
+      <a class="pcard" href="/professionals/referral/"><span class="ic"><svg class="i"><use href="#i-build"/></svg></span><h3>患者さんのご紹介・共同利用</h3><p>地域連携室が窓口です。CT・MRIなどの共同利用、内視鏡検査の直接予約も承ります。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="pcard" href="/professionals/ems/"><span class="ic" style="background:var(--red);color:var(--red-ink)"><svg class="i"><use href="#i-amb"/></svg></span><h3>救急隊の皆様へ</h3><p>24時間365日の受入体制と、連絡窓口をご案内します。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="pcard" href="/professionals/transfer/"><span class="ic" style="background:var(--orange)"><svg class="i"><use href="#i-walk"/></svg></span><h3>転院のご相談</h3><p>急性期治療を終えた患者さんの、回復期リハビリ病棟・療養病棟への転院をご相談ください。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
+    </div>
+    <div class="pro-tel"><span>地域連携室</span><b>048-663-2501（代表）</b><span>FAX 048-666-4673</span><span class="tmp">※地域連携室の直通番号を確認</span></div>
+  </div>
+</section>
+
+<!-- ===== お知らせ ===== -->
+<section class="sec news-sec" aria-labelledby="h-news">
+  <div class="wrap news-in">
+    <div>
+      <span class="en">NEWS</span><h2 id="h-news">お知らせ</h2>
+      <div class="ncat" role="tablist" aria-label="お知らせのカテゴリ">
+        <button role="tab" aria-selected="true" data-cat="all">すべて</button>
+        <button role="tab" aria-selected="false" data-cat="imp">重要なお知らせ</button>
+        <button role="tab" aria-selected="false" data-cat="info">皆様へ</button>
+        <button role="tab" aria-selected="false" data-cat="rec">採用</button>
+      </div>
+      <a class="btn" href="/news/">お知らせ一覧<svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+    <ul class="nlist">
+      <li data-cat="imp"><a href="#"><time datetime="2026-10-21">2026.10.21</time><span class="cat imp">重要</span><span class="t">≪整形外科≫外来診療枠変更のおしらせ</span><svg class="i"><use href="#i-arrow"/></svg></a></li>
+      <li data-cat="imp"><a href="#"><time datetime="2026-10-21">2026.10.21</time><span class="cat imp">重要</span><span class="t">≪心臓血管外科≫診療終了のおしらせ</span><svg class="i"><use href="#i-arrow"/></svg></a></li>
+      <li data-cat="info"><a href="#"><time datetime="2026-09-25">2026.09.25</time><span class="cat all">皆様へ</span><span class="t">2026年度 インフルエンザワクチン・コロナワクチンのご案内</span><svg class="i"><use href="#i-arrow"/></svg></a></li>
+      <li data-cat="info"><a href="#"><time datetime="2026-08-01">2026.08.01</time><span class="cat all">皆様へ</span><span class="t">広報誌「なのはな」第9号を発行しました</span><svg class="i"><use href="#i-arrow"/></svg></a></li>
+      <li data-cat="rec"><a href="#"><time datetime="2026-07-15">2026.07.15</time><span class="cat rec">採用</span><span class="t">看護師（回復期・療養・透析センター）を募集しています</span><svg class="i"><use href="#i-arrow"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== メディア掲載・スタッフインタビュー ===== -->
+<section class="sec" aria-labelledby="h-media">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">MEDIA &amp; STAFF</span><h2 id="h-media">メディア掲載・スタッフインタビュー</h2></div>
+    <div class="media">
+      <a class="mcard" href="#"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/about_our/hp用院長.jpg" alt="病院長 魚住 祥二郎" loading="lazy" width="600" height="450"><span class="lbl">メディア掲載</span></div><h3>病院長 魚住 祥二郎 インタビュー</h3><p>ドクターズ・ファイル</p></a>
+      <a class="mcard" href="#"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/about_our/2026hp.jpg" alt="法人代表 水澤 亮" loading="lazy" width="600" height="450"><span class="lbl">メディア掲載</span></div><h3>法人代表 水澤 亮 インタビュー</h3><p>メディカルノート</p></a>
+      <a class="mcard" href="#"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/riha/riha01a.jpg" alt="打ち合わせをするスタッフ" loading="lazy" width="600" height="450"><span class="lbl">スタッフの声</span></div><h3>「患者さんの笑顔が一番の励み」<br>回復期リハビリ病棟 看護師</h3><p><span class="tmp">※取材予定・仮テキスト</span></p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 病院について・アクセス ===== -->
+<section class="sec about-sec" id="access" aria-label="病院について・アクセス">
+  <div class="wrap about-in">
+    <div class="about-card">
+      <span class="en">ABOUT</span><h2>病院について</h2>
+      <p class="philo">信頼され、安心を届ける<br>地域の中核病院であり続ける</p>
+      <p class="philo-sub">昭和29年の開設以来、地域とともに歩んできました。</p>
+      <div class="director">
+        <div class="ph"><img src="https://ocgh.jp/wp-content/uploads/about_our/hp用院長.jpg" alt="病院長 魚住 祥二郎" loading="lazy" width="300" height="400"></div>
+        <div><small>病院長（内視鏡センター長 兼務）</small><h3>魚住 祥二郎</h3><p>日本門脈圧亢進症学会 技術認定医。「自分たちの病院は自分たちで創る」を胸に、職員とともに地域の医療を支えます。</p><a class="more" href="/about/greeting/">院長あいさつ<svg class="i"><use href="#i-arrow"/></svg></a></div>
+      </div>
+      <div class="about-links"><a href="/about/philosophy/">理念・基本方針</a><a href="/about/outline/">病院概要</a><a href="/about/history/">沿革</a><a href="/about/results/">診療実績</a><a href="/about/booklet/">広報誌</a></div>
+    </div>
+    <div class="access-card">
+      <span class="en">ACCESS</span><h2>アクセス</h2>
+      <p class="addr">〒331-0814 埼玉県さいたま市北区東大成町1-227<br><b>048-663-2501</b>（代表）　FAX 048-666-4673</p>
+      <dl class="route">
+        <div><dt><svg class="i"><use href="#i-train"/></svg>電車</dt><dd>ニューシャトル「鉄道博物館駅」から徒歩5分<br>東武アーバンパークライン「北大宮駅」から徒歩約7分<span class="tmp">※要確定</span></dd></div>
+        <div><dt><svg class="i"><use href="#i-bus"/></svg>バス</dt><dd>東武バス（大42・大51）「赤芝・大宮中央病院入口」から徒歩2分<br>さいたま市コミュニティバス「大宮中央総合病院」下車</dd></div>
+        <div><dt><svg class="i"><use href="#i-car"/></svg>お車</dt><dd>旧中山道「大宮郵便局（北）」交差点から川越方向へ50m<br>駐車場あり（外来の方は3時間無料）</dd></div>
+      </dl>
+      <div class="map"><img src="https://ocgh.jp/wp-content/uploads/map/g_map02.png" alt="大宮中央総合病院周辺の地図" loading="lazy" width="1572" height="834"></div>
+      <div class="btns"><a class="btn fill" href="https://www.google.com/maps/dir/?api=1&destination=大宮中央総合病院" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>現在地からの経路</a><a class="btn" href="/access/">アクセス・駐車場</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 採用情報 ===== -->
+<section class="sec" aria-labelledby="h-rec">
+  <div class="wrap rec-in">
+    <div>
+      <span class="en">RECRUIT</span><h2 id="h-rec">採用情報</h2>
+      <p class="philo" style="font-size:22px;margin:10px 0 0">一緒に、地域の医療を支えませんか</p>
+      <p class="lead">職員の子どもを預けられる院内保育室もあり、子育て中の方も安心して働けます。病院見学は随時受け付けています。</p>
+      <div class="urgent"><b>急募</b><p>看護師（常勤・非常勤）<br>回復期・療養・透析センター</p></div>
+      <a class="btn fill" href="/recruit/" style="margin-top:20px">採用情報を見る<svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="rec-cards">
+      <a class="rcard" href="/recruit/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/riha/riha04.jpg" alt="患者さんと向き合うスタッフ" loading="lazy" width="400" height="530"><h3>採用情報<svg class="i"><use href="#i-arrow"/></svg></h3></div></a>
+      <a class="rcard" href="/nursing/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/riha/riha02.jpg" alt="看護・リハビリのスタッフ" loading="lazy" width="400" height="530"><h3>看護部<svg class="i"><use href="#i-arrow"/></svg></h3></div></a>
+      <a class="rcard" href="/recruit/nursery/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/popo/poppo0002.jpg" alt="院内保育室ポッポ保育室" loading="lazy" width="400" height="530"><h3>ポッポ保育室<svg class="i"><use href="#i-arrow"/></svg></h3></div></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- バナー -->
+<aside class="ft-bnr" aria-label="関連リンク">
+  <div class="wrap bnrs">
+    <a href="https://kantaki-jurin.jp/" rel="noopener"><svg class="i"><use href="#i-home"/></svg><span>看護小規模多機能型居宅介護<br>いわつき樹林<small>関連施設</small></span></a>
+    <a href="https://kantaki-jurin.jp/houkan-jurin/" rel="noopener"><svg class="i"><use href="#i-heart"/></svg><span>訪問看護ステーション樹林<small>関連施設</small></span></a>
+    <a href="/about/booklet/"><svg class="i"><use href="#i-book"/></svg><span>広報誌「なのはな」<small>最新号 第9号</small></span></a>
+    <a href="https://www.instagram.com/oomiya_cgh/" rel="noopener"><svg class="i"><use href="#i-insta"/></svg><span>公式Instagram<small>@oomiya_cgh</small></span></a>
+  </div>
+</aside>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a class="ft-logo" href="/"><img src="https://ocgh.jp/wp-content/themes/original/cmn/images/logo.png" alt="医療法人ヘブロン会 大宮中央総合病院" width="353" height="88" loading="lazy"></a>
+        <address>〒331-0814 埼玉県さいたま市北区東大成町1-227<br><b>048-663-2501</b>（代表）<br>FAX 048-666-4673<br>外来受付 午前 8:00〜11:30／午後 12:00〜16:30<br>休診日 土曜午後・日曜・祝日・年末年始</address>
+      </div>
+      <nav class="ft-nav" aria-label="フッターナビゲーション">
+        <div><h3>受診・入院</h3><ul><li><a href="#">受診される方へ</a></li><li><a href="#">外来担当医表</a></li><li><a href="#">夜間・休日の受診</a></li><li><a href="#">入院・面会</a></li><li><a href="#">症状から探す</a></li></ul></div>
+        <div><h3>診療科・部門</h3><ul><li><a href="#">診療科一覧</a></li><li><a href="#">救急総合医療センター</a></li><li><a href="#">内視鏡センター</a></li><li><a href="#">透析センター</a></li><li><a href="#">リハビリテーション</a></li></ul></div>
+        <div><h3>健診・医療機関</h3><ul><li><a href="#">健診・人間ドック</a></li><li><a href="#">医療機関の方へ</a></li><li><a href="#">救急隊の皆様へ</a></li><li><a href="#">連携大学病院</a></li></ul></div>
+        <div><h3>病院について</h3><ul><li><a href="#">病院概要</a></li><li><a href="#">アクセス・駐車場</a></li><li><a href="#">採用情報</a></li><li><a href="#">お知らせ</a></li><li><a href="#">お問い合わせ</a></li><li><a href="#">ご意見・ご感想</a></li></ul></div>
+      </nav>
+    </div>
+    <div class="ft-bottom">
+      <ul><li><a href="#">個人情報保護方針</a></li><li><a href="#">患者さんの権利</a></li><li><a href="#">サイトマップ</a></li></ul>
+      <small>© 医療法人ヘブロン会 大宮中央総合病院</small>
+    </div>
+  </div>
+</footer>
+
+<a class="pagetop" href="#" aria-label="ページの先頭へ"><svg class="i"><use href="#i-up"/></svg></a>
+
+<nav class="sp-fix" aria-label="よく使うボタン">
+  <a class="er" href="tel:0486632501"><svg class="i"><use href="#i-phone"/></svg>救急・お電話</a>
+  <a href="/guide/schedule/"><svg class="i"><use href="#i-cal"/></svg>外来担当医表</a>
+  <a href="/access/"><svg class="i"><use href="#i-pin"/></svg>アクセス</a>
+</nav>
+
+<script>
+// KV写真タイルの入れ替え（参考：武田総合病院）。一定間隔で1枚ずつ、下から写真が差し替わる
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var base='https://ocgh.jp/wp-content/uploads/';
+  var pool=['shinryou/takadadrhp.jpg','riha/riha02.jpg','naisikyou/top1.png','riha/riha04.jpg','riha/riha01a.jpg','riha/riha03.jpg','naisikyou/center1.png','dr/kaneko2.jpg','tsuyomi/touseki.png'].map(function(p){return base+p});
+  var tiles=[].slice.call(document.querySelectorAll('.mosaic figure'));
+  var last=-1;
+  function swap(){
+    var vis=tiles.filter(function(t){return t.offsetParent!==null});
+    if(!vis.length) return;
+    var i; do{ i=Math.floor(Math.random()*vis.length);}while(vis.length>1 && i===last);
+    last=i;
+    var fig=vis[i];
+    var shown=[].map.call(document.querySelectorAll('.mosaic img'),function(m){return m.src});
+    var cand=pool.filter(function(u){return shown.indexOf(u)<0});
+    var url=cand[Math.floor(Math.random()*cand.length)];
+    var img=new Image(); img.className='next'; img.alt=''; img.src=url;
+    img.onload=function(){
+      fig.appendChild(img);
+      setTimeout(function(){ while(fig.children.length>1) fig.removeChild(fig.firstElementChild); img.classList.remove('next'); img.style.clipPath='none'; }, 1300);
+    };
+  }
+  setTimeout(function(){ setInterval(swap, 2600); }, 2400);
+})();
+// お知らせのカテゴリ切替（カンプ用の簡易動作）
+document.querySelectorAll('.ncat button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.ncat button').forEach(function(x){x.setAttribute('aria-selected','false')});
+    b.setAttribute('aria-selected','true');
+    var c=b.dataset.cat;
+    document.querySelectorAll('.nlist li').forEach(function(li){li.style.display=(c==='all'||li.dataset.cat===c)?'':'none'});
+  });
+});
+// 数字タブ（実装時に年度データを切替）
+document.querySelectorAll('.tabs button').forEach(function(b){
+  b.addEventListener('click',function(){document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true')});
+});
+</script>
+</body>
+</html>
