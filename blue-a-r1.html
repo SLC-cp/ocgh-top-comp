@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>【A案 修正版（青＋紺）】大宮中央総合病院｜さいたま市北区の総合病院・24時間救急（北大宮・鉄道博物館駅）</title>
+<title>大宮中央総合病院｜さいたま市北区の総合病院・24時間救急（北大宮・鉄道博物館駅）</title>
 <meta name="description" content="さいたま市北区の大宮中央総合病院（255床）。24時間365日の救急受入、内視鏡・透析・回復期リハビリ・人間ドックに対応。外来受付時間・休診情報・外来担当医表、アクセスはこちら。">
 <link rel="canonical" href="https://ocgh.jp/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="大宮中央総合病院｜さいたま市北区の総合病院・24時間救急">
 <meta property="og:url" content="https://ocgh.jp/">
-<!-- デザインカンプ A案 修正版 r1（blue-a.html を複製。修正はこのファイルに入れる）。元：デザインカンプ v1（2026-11-18）。写真は現行サイト ocgh.jp の画像を仮使用。撮影後に差し替え -->
+<!-- デザインカンプ v1（2026-11-18）。写真は現行サイト ocgh.jp の画像を仮使用。撮影後に差し替え。配色はカラー確定「A案（青＋紺）」（2026-12-14 確定）を適用 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -68,13 +68,14 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 h2{font-family:var(--maru);font-size:34px;line-height:1.45;font-weight:700;margin-top:8px;letter-spacing:.04em}
 h3{font-family:var(--maru);font-weight:700;line-height:1.5}
 .lead{color:var(--sub);margin-top:14px;max-width:720px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 26px;border-radius:var(--r-s);font-weight:700;font-size:15px;border:2px solid var(--green);color:var(--green-d);background:#fff;transition:.2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 26px;border-radius:60px;font-weight:700;font-size:15px;border:2px solid var(--green);color:var(--green-d);background:#fff;transition:.2s;box-shadow:0px 2px 4px rgb(59 59 59 / 29%)}
 .btn:hover{background:var(--green-l)}
 .btn.fill{background:var(--btn);border-color:var(--btn);color:#fff}
 .btn.fill:hover{background:var(--green-dd);border-color:var(--green-dd)}
 .btn.red{background:var(--red);border-color:var(--red);color:var(--red-ink)}
 .btn.red:hover{background:var(--red-d)}
 .btn .i{font-size:18px}
+.btn img.i{width:18px;height:18px;object-fit:contain}
 .more{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--green-d);font-size:14px}
 .more .i{transition:.2s}
 a:hover .more .i,.more:hover .i{transform:translateX(4px)}
@@ -82,7 +83,7 @@ a:hover .more .i,.more:hover .i{transform:translateX(4px)}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* ===== ヘッダー ===== */
-.alert{background:var(--yellow-l);color:var(--ink);font-size:14px}
+.alert{background:#b1d0ff;color:var(--ink);font-size:14px}
 .alert .wrap{display:flex;gap:14px;align-items:center;padding-top:9px;padding-bottom:9px}
 .alert b{background:var(--ink);color:#fff;font-size:12px;padding:1px 10px;border-radius:var(--r-s);flex:none}
 .alert a{text-decoration:underline;text-underline-offset:3px}
@@ -94,10 +95,12 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .util{display:flex;align-items:center;justify-content:flex-end;gap:20px;font-size:13px;color:var(--sub)}
 .util a{display:inline-flex;align-items:center;gap:5px}
 .util a:hover{color:var(--green)}
+.util a img.i{width:13px;height:13px;object-fit:contain}
 .fsize{display:flex;align-items:center;gap:4px}
 .fsize span{border:1px solid var(--line);border-radius:6px;padding:0 8px;font-size:12px;cursor:pointer}
 .fsize span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .search{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:var(--r-s);padding:4px 14px;width:200px;color:#aaa;font-size:12px}
+.search img.i{width:12px;height:12px;object-fit:contain}
 .gnav{display:flex;gap:26px;font-weight:700;font-size:15px;white-space:nowrap}
 .gnav a{position:relative;padding:4px 0}
 .gnav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:3px;background:var(--yellow);transform:scaleX(0);transition:.2s}
@@ -105,8 +108,10 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .hd-tel{display:flex;flex-direction:column;justify-content:center;padding:0 22px;border-left:1px solid var(--line);line-height:1.3;white-space:nowrap}
 .hd-tel small{font-size:11px;color:var(--sub)}
 .hd-tel b{font-family:var(--maru);font-size:24px;color:var(--green-d);letter-spacing:.02em;display:flex;align-items:center;gap:6px}
+.hd-tel b img.i{width:24px;height:24px;object-fit:contain}
 .hd-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:96px;font-size:12px;font-weight:700;border-left:1px solid var(--line)}
 .hd-btn .i{font-size:24px}
+.hd-btn img.i{width:24px;height:24px;object-fit:contain}
 .hd-btn.er{background:var(--red);color:var(--red-ink);border:0}
 .hd-btn.er:hover{background:var(--red-d)}
 .hd-btn.menu{display:none}
@@ -115,16 +120,17 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .kv{position:relative;background:var(--green-ll);overflow:hidden}
 
 .kv-in{position:relative;display:grid;grid-template-columns:minmax(520px,44%) 1fr;min-height:720px}
-.kv-txt{padding:64px 48px 56px max(24px,calc((100vw - 1440px)/2 + 32px));display:flex;flex-direction:column;justify-content:center}
-.kv h1{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--green-d);background:#fff;border-radius:var(--r-s);padding:5px 16px;align-self:flex-start;box-shadow:var(--shadow)}
+.kv-txt{padding:5rem 4rem;display:flex;flex-direction:column;justify-content:center}
+.kv h1{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--green-d);background:#fff;border-radius:var(--r-s);padding:5px 16px}
 .kv h1::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--yellow)}
-.catch{font-family:var(--maru);font-size:50px;line-height:1.45;font-weight:700;margin:22px 0 16px;letter-spacing:.06em}
+.catch{font-family:var(--maru);font-size:clamp(46px,calc(5.97vw - 18.26px),100px);line-height:1.2;font-weight:700;margin:28px 0;letter-spacing:2px;text-align:center}
 .catch em{font-style:normal;color:var(--green)}
-.kv-sub{color:var(--sub);font-size:16px;margin-bottom:32px}
+.kv-sub{color:var(--sub);font-size:16px;margin-bottom:62px}
 .purpose{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.purpose a{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border-radius:var(--r);padding:18px 8px 16px;font-weight:700;font-size:14px;line-height:1.4;text-align:center;box-shadow:var(--shadow);border:2px solid transparent;transition:.2s}
+.purpose a{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border-radius:var(--r);padding:18px 8px 16px;font-weight:700;font-size:14px;line-height:1.4;text-align:center;border:2px solid transparent;transition:.2s;box-shadow:0px 2px 4px rgb(59 59 59 / 29%)}
 .purpose a:hover{border-color:var(--green);transform:translateY(-2px)}
 .purpose .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--green-l);color:var(--green);font-size:26px}
+.purpose .ic img{width:26px;height:26px;object-fit:contain}
 .purpose a.er{background:var(--red);color:var(--red-ink)}
 .purpose a.er .ic{background:var(--red-ink);color:var(--red)}
 .purpose a.er:hover{border-color:var(--red-d)}
@@ -142,18 +148,18 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 @keyframes zoomOut{from{transform:scale(1.12)}to{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.mosaic figure{animation:none;clip-path:none}.mosaic img,.mosaic img.next{animation:none;clip-path:none}}
 @media (prefers-reduced-motion:reduce){.mosaic figure{animation:none}}
-.kv-badge{position:absolute;left:calc(44% + 28px);bottom:96px;width:150px;height:150px;border-radius:50%;background:var(--red);color:var(--red-ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--maru);font-weight:700;line-height:1.3;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.18);z-index:2}
+.kv-badge{position:absolute;right:40px;bottom:96px;width:150px;height:150px;border-radius:50%;background:var(--red);color:var(--red-ink);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--maru);font-weight:700;line-height:1.3;text-align:center;z-index:2}
 .kv-badge small{font-size:12px}
 .kv-badge b{font-size:30px}
 .kv-badge span{font-size:13px}
-.kv-news{position:absolute;right:28px;bottom:28px;z-index:3;display:flex;gap:14px;align-items:center;background:#fff;border-radius:var(--r);padding:14px 18px;box-shadow:0 10px 30px rgba(0,0,0,.12);max-width:380px;font-size:14px;line-height:1.5}
+.kv-news{position:absolute;right:28px;bottom:28px;z-index:3;display:flex;gap:14px;align-items:center;background:#fff;border-radius:var(--r);padding:14px 18px;max-width:380px;font-size:14px;line-height:1.5}
 .kv-news .tag{flex:none;background:var(--green-d);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:var(--r-s)}
 .kv-news time{display:block;font-size:12px;color:var(--sub)}
 .kv-news b{font-weight:700}
 
 /* ===== 受付時間 ===== */
 .hours{position:relative;z-index:2;margin-top:-1px}
-.hours-card{background:#fff;border-radius:var(--r-l);box-shadow:0 10px 40px rgba(20,40,80,.08);padding:40px 44px;display:grid;grid-template-columns:1.25fr 1fr .85fr;gap:40px;margin-top:-56px;position:relative}
+.hours-card{background:#fff;border-radius:var(--r-l);padding:40px 44px;display:grid;grid-template-columns:1.25fr 1fr .85fr;gap:40px;position:relative;border:1px solid var(--line);align-items:start}
 .hours h2{font-size:24px;margin:0 0 16px}
 .htable{width:100%;border-collapse:separate;border-spacing:0;font-size:15px}
 .htable th,.htable td{padding:12px 14px;text-align:left;border-bottom:1px dashed var(--line)}
@@ -166,47 +172,59 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .hnote dt{flex:none;font-weight:700;font-size:12px;background:var(--cream2);border-radius:6px;padding:0 8px;height:24px;line-height:24px}
 .closed h3{font-size:17px;display:flex;align-items:center;gap:8px;margin-bottom:10px}
 .closed h3 .i{color:var(--orange)}
+.closed h3 img.i{width:17px;height:17px;object-fit:contain}
 .closed li{display:grid;grid-template-columns:92px 1fr;gap:8px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.6}
 .closed li time{font-weight:700;color:var(--orange-d)}
 .closed .more{margin-top:12px}
 .hbtns{display:flex;flex-direction:column;gap:10px}
-.hbtns .btn{justify-content:flex-start;padding:14px 20px;border-radius:var(--r-s)}
+.hbtns .btn{justify-content:flex-start;padding:14px 20px;border-radius:60px;box-shadow:0px 2px 4px rgb(59 59 59 / 29%)}
 .hbtns .btn .arr{margin-left:auto}
-.hbtns .tel{margin-top:6px;background:var(--cream);border-radius:var(--r-s);padding:12px 16px;line-height:1.35}
+.hbtns .tel{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px;background:var(--red);border-radius:60px;padding:14px 20px;line-height:1.35;border:2px solid #1B2A5C;box-shadow:0px 2px 4px rgb(59 59 59 / 29%);color:#1B2A5C}
+.hbtns .tel:hover{background:#e6ff22;border-color:#1B2A5C}
 .hbtns .tel small{font-size:12px;color:var(--sub)}
-.hbtns .tel b{display:flex;align-items:center;gap:6px;font-family:var(--maru);font-size:24px;color:var(--green-d)}
+.hbtns .tel b{display:flex;align-items:center;gap:6px;font-family:var(--maru);font-size:24px;color:var(--red-ink)}
+.hbtns .tel b img.i{width:24px;height:24px;object-fit:contain}
+.hbtns .tel .arr{font-size:18px;flex:none}
 
 /* ===== 救急 ===== */
-.er-sec{background:linear-gradient(180deg,#fff 0,#fff 120px,var(--red-l) 120px)}
-.er-box{display:grid;grid-template-columns:1fr 1.05fr;background:#fff;border-radius:var(--r-l);overflow:hidden;box-shadow:var(--shadow)}
-.er-photo{position:relative;min-height:520px}
-.er-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.er-photo .lbl{position:absolute;left:24px;top:24px;background:var(--er-lbl);color:#fff;font-family:var(--maru);font-weight:700;padding:8px 18px;border-radius:var(--r-s);display:flex;align-items:center;gap:8px}
-.er-body{padding:56px 56px 52px}
-.er-body .en{color:var(--green-d)}
-.er-body .en::before{background:var(--green);box-shadow:0 0 0 4px var(--green-l)}
-.er-body p{margin-top:18px}
-.er-call{margin-top:26px;background:var(--red-l);border-radius:var(--r);padding:22px 26px}
-.er-call p{margin:0;font-weight:700;font-size:15px}
-.er-call a{display:flex;align-items:center;gap:12px;white-space:nowrap;font-family:var(--maru);font-size:44px;font-weight:700;color:var(--red-t);line-height:1.2;margin-top:4px;letter-spacing:.02em}
-.er-call a .i{font-size:36px}
-.er-call small{font-size:13px;color:var(--sub)}
-.er-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
-.er-facts div{border:2px solid var(--red-l);border-radius:var(--r-s);padding:12px 16px;line-height:1.5;font-size:13px;color:var(--sub)}
-.er-facts b{display:block;font-family:var(--maru);font-size:22px;color:var(--ink)}
-.er-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.er-links .btn{border-color:var(--green-d);color:var(--green-d)}
-.er-links .btn:hover{background:var(--green-l)}
-.er-links .btn.red{color:#fff}
+.er-sec{background:var(--green-dd)}
+.er-box{display:grid;grid-template-columns:38% 1fr;overflow:hidden}
+.er-photo{position:relative}
+.er-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center}
+.er-body{padding:56px 56px 0px;color:#fff}
+.er-banner{margin:-56px -56px 24px;background:var(--yellow);color:var(--yellow-ink);font-weight:700;font-family:var(--maru);display:flex;align-items:center;gap:8px;padding:14px 56px}
+.er-banner img.i{width:18px;height:18px;object-fit:contain}
+.er-body .en{color:var(--yellow)}
+.er-body .en::before{background:var(--yellow);box-shadow:0 0 0 4px rgba(255,255,255,.2)}
+.er-body h2{color:#fff}
+.er-body p{margin-top:18px;color:rgba(255,255,255,.82)}
+.er-cta{margin:26px -56px 0;background:rgba(255,255,255,.08);border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18);padding:22px 56px}
+.er-call{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.er-call p{margin:0;font-weight:700;font-size:22px;font-family:var(--maru);color:#fff;line-height:1.4}
+.er-call small{font-size:13px;color:rgba(255,255,255,.65)}
+.er-links{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.er-links .btn{border-color:#fff;color:#fff;background:transparent;border-radius:60px;box-shadow:0px 2px 4px rgb(0 0 0 / 29%)}
+.er-links .btn:hover{background:rgba(255,255,255,.1)}
+.er-links .btn.red{background:var(--red);border-color:#1B2A5C;color:#1B2A5C}
+.er-links .btn.red:hover{background:#e6ff22;border-color:#1B2A5C}
+.er-links .btn.fill{background:var(--green);border-color:var(--green);color:#fff}
+.er-links .btn.fill:hover{background:var(--green-l);border-color:var(--green-l);color:var(--green-dd)}
+.er-facts{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.er-facts div{border:1px solid rgba(255,255,255,.18);border-radius:var(--r-s);background:rgba(255,255,255,.08);text-align:center;padding:16px 20px}
+.er-facts span{display:inline-block;background:rgba(255,255,255,.15);color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:4px;margin-bottom:0px}
+.er-facts b{display:block;font-family:var(--maru);font-size:28px;color:#fff}
+.er-facts b em{color:var(--yellow);font-style:normal;font-size:43px}
 
 /* ===== よく見られている ===== */
+.quick-sec{background:var(--cream);padding-bottom:40px}
 .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.quick a{display:flex;align-items:center;gap:14px;background:var(--cream);border-radius:var(--r);padding:18px 20px;font-weight:700;transition:.2s;border:2px solid transparent}
-.quick a:hover{border-color:var(--yellow);background:#fff}
-.quick .ic{width:46px;height:46px;border-radius:var(--r-s);background:#fff;color:var(--orange);display:grid;place-items:center;font-size:24px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.quick a{display:flex;align-items:center;gap:14px;background:#fff;border-radius:15px;padding:12px 20px 12px 12px;font-weight:700;transition:.2s;border:2px solid var(--green);color:var(--green-d);box-shadow:0px 2px 4px rgb(59 59 59 / 29%)}
+.quick a:hover{background:var(--green-l);border-color:var(--green-d);transform:translateY(-2px)}
+.quick .ic{width:46px;height:46px;border-radius:50%;background:var(--green-l);color:var(--green-d);display:grid;place-items:center;font-size:24px;flex:none}
+.quick .ic img{width:24px;height:24px;object-fit:contain}
 .quick .arr{margin-left:auto;color:var(--sub)}
-.kw{display:grid;grid-template-columns:420px 1fr;gap:28px;align-items:center;margin-top:28px;padding:22px 28px;border:2px dashed var(--line);border-radius:var(--r)}
-.kw form{display:flex;background:#fff;border:2px solid var(--green);border-radius:var(--r-s);overflow:hidden}
+.kw{display:grid;grid-template-columns:420px 1fr;gap:28px;align-items:center;margin-top:28px;padding:22px 28px;border:2px dashed #acb8cb;border-radius:var(--r)}
+.kw form{display:flex;background:#fff;border:2px solid var(--green-dd);border-radius:var(--r-s);overflow:hidden}
 .kw input{flex:1;border:0;padding:12px 20px;font:inherit;font-size:15px;outline:none;min-width:0}
 .kw button{border:0;background:var(--green-dd);color:#fff;padding:0 22px;font:inherit;font-weight:700;cursor:pointer}
 .kw-tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px}
@@ -215,15 +233,16 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .kw-tags a:hover{background:var(--green-l)}
 
 /* ===== 診療科 ===== */
-.dept-sec{background:var(--cream)}
+.dept-sec{background:var(--cream);padding-top:40px}
 
 .dept-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.dept{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column}
+.dept{background:#fff;border-radius:var(--r);overflow:hidden;transition:.25s;display:flex;flex-direction:column;box-shadow:var(--shadow)}
 .dept:hover{transform:translateY(-4px)}
 .dept .ph{aspect-ratio:16/10;overflow:hidden;background:var(--green-l)}
 .dept .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
 .dept:hover .ph img{transform:scale(1.05)}
 .dept .ph.ill{display:grid;place-items:center;color:var(--green);font-size:56px;background:var(--green-ll)}
+.dept .ph.ill img.i{width:56px;height:56px;object-fit:contain}
 .dept .body{padding:16px 18px 18px;display:flex;align-items:center;justify-content:space-between;gap:8px}
 .dept h3{font-size:18px}
 .dept small{display:block;font-size:12px;color:var(--sub);font-family:var(--sans);font-weight:400}
@@ -231,19 +250,20 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .dept.all{background:var(--green-dd);color:#fff;justify-content:center;align-items:center;text-align:center;padding:24px;gap:10px;font-family:var(--maru);font-weight:700;font-size:18px}
 .dept.all .arr{background:#fff}
 .dept-sub{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
-.tlist{background:#fff;border-radius:var(--r);padding:26px 28px}
+.tlist{background:#fff;border-radius:var(--r);padding:26px 28px;border:1px solid var(--line)}
 .tlist h3{font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .tlist h3::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--yellow)}
 .tlist ul{display:flex;flex-wrap:wrap;gap:8px}
-.tlist a{display:inline-block;border:1px solid var(--line);border-radius:var(--r-s);padding:5px 16px;font-size:14px;font-weight:500;transition:.2s}
-.tlist a:hover{border-color:var(--green);color:var(--green);background:var(--green-ll)}
+.tlist a{display:inline-block;background:var(--green-ll);color:var(--green-d);border:1px solid transparent;border-radius:var(--r-s);padding:5px 16px;font-size:14px;font-weight:500;transition:.2s}
+.tlist a:hover{background:var(--green-l);border-color:var(--green)}
 
 /* ===== 症状 ===== */
 .sym{display:grid;grid-template-columns:repeat(8,1fr);gap:16px}
 .sym a{text-align:center;font-weight:700;font-size:14px;line-height:1.4}
-.sym .c{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-family:var(--maru);font-size:34px;margin:0 auto 10px;width:100%;max-width:120px;background:#fff;color:var(--green-d);border:3px solid #fff;box-shadow:0 0 0 2px var(--ring);transition:.2s}
-.sym a:nth-child(even) .c{background:var(--green-ll);color:var(--green-d);box-shadow:0 0 0 2px var(--green-l)}
-.sym a:hover .c{transform:translateY(-4px) rotate(-4deg)}
+.sym .c{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-family:var(--maru);font-size:34px;margin:0 auto 10px;width:100%;max-width:120px;background:#fff;color:var(--green-d);border:2px solid var(--green);transition:.2s}
+.sym .c img{width:70px;height:70px;object-fit:contain}
+.sym a:nth-child(even) .c{background:var(--green-ll);color:var(--green-d)}
+.sym a:hover .c{transform:translateY(-4px) rotate(-4deg);background:var(--green-ll)}
 .sym-foot{display:flex;justify-content:center;margin-top:36px}
 
 /* ===== 整形外科 ===== */
@@ -252,13 +272,15 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .ortho .wrap{position:relative;z-index:1}
 .ortho .en{color:var(--yellow)}
 .ortho .en::before{box-shadow:0 0 0 4px rgba(255,255,255,.2)}
-.ortho-top{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.ortho-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .ortho .lead{color:rgba(255,255,255,.82)}
-.ortho-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.ortho-nums div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:18px 16px;text-align:center;font-size:13px;line-height:1.5}
-.ortho-nums b{display:block;font-family:var(--maru);font-size:40px;color:var(--yellow);line-height:1.3}
-.ortho-nums b small{font-size:16px;margin-left:2px}
-.ortho-nums p{grid-column:1/-1;font-size:12px;color:rgba(255,255,255,.65);text-align:right}
+.ortho-nums-col{padding-top:8px}
+.ortho-nums{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.2)}
+.ortho-nums div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:18px 4px;border-bottom:1px solid rgba(255,255,255,.2)}
+.ortho-nums span{font-size:15px;font-weight:700;color:rgba(255,255,255,.8)}
+.ortho-nums b{font-family:var(--maru);font-size:32px;font-weight:700;color:var(--yellow);flex:none}
+.ortho-nums b small{font-size:14px;margin-left:2px;color:rgba(255,255,255,.8);font-weight:400}
+.ortho-nums-note{font-size:12px;color:rgba(255,255,255,.6);text-align:right;margin-top:10px}
 .docs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
 .doc{background:#fff;color:var(--ink);border-radius:var(--r-l);overflow:hidden;display:flex;flex-direction:column}
 .doc .ph{background:var(--green-ll);position:relative;aspect-ratio:4/3}
@@ -275,41 +297,42 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .ortho-foot{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;align-items:center}
 .ortho-foot .btn{border-color:#fff;color:#fff;background:transparent}
 .ortho-foot .btn:hover{background:rgba(255,255,255,.1)}
-.ortho-foot .btn.fill{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+.ortho-foot .btn.red{background:var(--red);border-color:#1B2A5C;color:#1B2A5C}
+.ortho-foot .btn.red:hover{background:#e6ff22;border-color:#1B2A5C}
 .ortho-foot p{font-size:13px;color:rgba(255,255,255,.7);margin-left:8px}
 
 /* ===== 特長 ===== */
+.feat-sec{background:#ffffff}
 .feat{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
-.fcard{display:grid;grid-template-columns:44% 1fr;background:var(--cream);border-radius:var(--r-l);overflow:hidden;transition:.25s}
-.fcard:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.fcard{display:grid;grid-template-columns:44% 1fr;background:#fff;border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden;transition:.25s;box-shadow:var(--shadow)}
+.fcard:hover{transform:translateY(-3px)}
 .fcard .ph{position:relative;min-height:260px}
 .fcard .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.fcard .no{position:absolute;left:16px;top:12px;font-family:var(--maru);font-weight:700;font-size:44px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.25);line-height:1}
+.fcard .no{position:absolute;left:16px;top:12px;font-family:var(--maru);font-weight:700;font-size:44px;color:#fff;line-height:1}
 .fcard .body{padding:30px 28px 26px;display:flex;flex-direction:column}
 .fcard h3{font-size:21px}
-.fcard .k{display:inline-block;margin-top:10px;font-family:var(--maru);font-weight:700;color:var(--green-d);background:#fff;border-radius:var(--r-s);padding:4px 12px;font-size:14px;align-self:flex-start}
-.fcard .k b{font-size:22px;color:var(--green)}
-.fcard p{font-size:15px;margin-top:10px;color:var(--sub)}
+.fcard .k{display:inline-block;margin-top:10px;font-family:var(--maru);font-weight:700;color:var(--green-d);background:var(--green-ll);border-radius:var(--r-s);padding:4px 12px;font-size:14px;align-self:flex-start}
+.fcard .k b{font-size:22px;color:var(--green-d)}
+.fcard p{font-size:15px;margin-top:10px;color:var(--ink)}
 .fcard .more{margin-top:auto;padding-top:12px}
 
 /* ===== 役割 ===== */
 .role{background:var(--green-ll)}
-.role-in{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
-.cycle{position:relative;aspect-ratio:1;max-width:520px;margin:0 auto;width:100%}
-.cycle .ring{position:absolute;inset:12%;border-radius:50%;border:3px dashed var(--green-l)}
-.cycle .core{position:absolute;inset:32%;border-radius:50%;background:#fff;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--maru);font-weight:700;line-height:1.45}
-.cycle .core img{width:58%;margin-bottom:6px}
-.cycle .core span{font-size:13px;color:var(--sub)}
-.node{position:absolute;width:36%;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;font-family:var(--maru);font-weight:700;font-size:17px;line-height:1.35;box-shadow:0 10px 24px rgba(0,0,0,.12)}
-.node small{font-size:12px;font-weight:500;opacity:.9;font-family:var(--sans)}
-.node .i{font-size:28px;margin-bottom:4px}
-.n1{left:32%;top:0;background:var(--red);color:var(--red-ink)}
-.n2{right:0;top:32%;background:var(--green-dd)}
-.n3{left:32%;bottom:0;background:var(--green-dd)}
-.n4{left:0;top:32%;background:var(--orange)}
-.role-stats{display:flex;gap:12px;margin-top:22px}
-.role-stats div{background:#fff;border-radius:var(--r-s);padding:12px 18px;box-shadow:var(--shadow);font-size:13px;color:var(--sub);line-height:1.5}
-.role-stats b{display:block;font-family:var(--maru);font-size:26px;color:var(--green-d)}
+.role-in{display:block}
+.role-head-row{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:center}
+.role-head-row > div:first-child{max-width:520px}
+.cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
+.feat4{background:var(--orange);border-radius:var(--r-l);padding:28px 24px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.feat4 .ic{width:34px;height:34px;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;flex:none}
+.feat4 .ic img{width:34px;height:34px;object-fit:contain;filter:brightness(0) invert(1)}
+.feat4 .tx{font-family:var(--sans);font-weight:700;font-size:15px;color:#fff}
+.feat4 .tx small{display:block;font-size:12px;font-weight:500;color:rgba(255,255,255,.75);margin-top:3px}
+.feat4 b{display:block;font-family:var(--maru);font-weight:700;font-size:48px;color:var(--yellow);line-height:1.2;letter-spacing:.02em;margin-top:8px}
+.feat4 b small{font-size:16px;font-weight:500;color:rgba(255,255,255,.85);margin-left:4px;font-family:var(--sans)}
+.role-stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:22px}
+.role-head-row .role-stats{margin-top:4px}
+.role-stats div{background:none;border-left:3px solid var(--green);padding:0 0 0 18px;font-size:14px;color:var(--sub);line-height:1.5}
+.role-stats b{display:block;font-family:var(--maru);font-size:44px;color:var(--green-dd);line-height:1.15;margin-top:2px}
 .univ{margin-top:24px;background:#fff;border-radius:var(--r);padding:20px 24px;border:1px solid var(--line)}
 .univ h3{font-size:15px;margin-bottom:6px}
 .univ ul{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--sub)}
@@ -317,13 +340,16 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .role .btns{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
 
 /* ===== 健診 ===== */
-.ken{display:grid;grid-template-columns:1fr 1fr;border-radius:var(--r-l);overflow:hidden;background:var(--green-ll)}
+.ken{display:grid;grid-template-columns:420px 1fr;border-radius:var(--r-l);overflow:hidden;background:var(--green-ll)}
 .ken .ph{position:relative;min-height:460px}
 .ken .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ken .body{padding:56px 56px 48px}
 .courses{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0}
-.courses a{background:#fff;border-radius:var(--r-s);padding:14px 16px;font-weight:700;display:flex;align-items:center;gap:10px;font-size:15px}
-.courses a .i{color:var(--orange);font-size:20px}
+.courses a{background:#fff;border-radius:15px;padding:12px 16px 12px 12px;font-weight:700;display:flex;align-items:center;gap:14px;font-size:15px;border:2px solid var(--green);color:var(--green-d);transition:.2s;box-shadow:0px 2px 4px rgb(59 59 59 / 29%)}
+.courses a:hover{background:var(--green-l);border-color:var(--green-d);transform:translateY(-2px)}
+.courses a .ic{width:46px;height:46px;border-radius:50%;background:var(--green-l);color:var(--green-d);display:grid;place-items:center;flex:none}
+.courses a img.i{width:24px;height:24px;object-fit:contain}
+.courses a .arr{margin-left:auto;color:var(--sub)}
 .courses a small{display:block;font-size:12px;color:var(--sub);font-weight:400}
 .ken-info{font-size:14px;color:var(--sub)}
 .ken-info b{color:var(--ink);font-family:var(--maru);font-size:18px}
@@ -339,22 +365,26 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .tabs button[aria-selected=true]{background:var(--green-dd);color:#fff}
 .data{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .dcard{background:#fff;border-radius:var(--r-l);padding:28px 24px;text-align:center;position:relative}
-.dcard .i{font-size:34px;color:var(--orange);margin:0 auto 6px}
+.dcard .i{font-size:34px;color:var(--orange);margin:0 auto 6px;width:34px;height:34px;object-fit:contain;display:block}
 .dcard h3{font-size:15px;color:var(--sub);font-family:var(--sans);font-weight:700}
 .dcard b{display:block;font-family:var(--maru);font-size:52px;color:var(--green-d);line-height:1.2;letter-spacing:.02em}
+.dcard b .num{font-variant-numeric:tabular-nums}
 .dcard b small{font-size:18px;margin-left:4px;color:var(--ink)}
 .dcard p{font-size:12px;color:var(--sub)}
 .data-note{font-size:12px;color:var(--sub);margin-top:16px;text-align:right}
 
 /* ===== 医療機関 ===== */
+.pro-sec{background:var(--green-dd);color:#fff}
+.pro-sec .en{color:var(--yellow)}
 .pro{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.pcard{border:2px solid var(--green-l);border-radius:var(--r-l);padding:30px 28px;transition:.2s;display:flex;flex-direction:column}
+.pcard{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:var(--r-l);padding:30px 28px;transition:.2s;display:flex;flex-direction:column;box-shadow:var(--shadow)}
 .pcard:hover{border-color:var(--green);background:var(--green-ll)}
 .pcard .ic{width:56px;height:56px;border-radius:var(--r-s);background:var(--green-dd);color:#fff;display:grid;place-items:center;font-size:28px;margin-bottom:14px}
+.pcard .ic .pic{width:28px;height:28px;object-fit:contain}
 .pcard h3{font-size:20px}
 .pcard p{font-size:14px;color:var(--sub);margin:8px 0 14px}
 .pcard .more{margin-top:auto}
-.pro-tel{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;background:var(--green-ll);border-radius:var(--r);padding:18px 28px;font-size:14px}
+.pro-tel{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:18px 28px;font-size:14px}
 .pro-tel b{font-family:var(--maru);font-size:22px;color:var(--green-d)}
 
 /* ===== お知らせ ===== */
@@ -389,7 +419,7 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 /* ===== 病院について・アクセス ===== */
 .about-sec{background:linear-gradient(180deg,#fff 0,#fff 50%,var(--green-ll) 50%)}
 .about-in{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.about-card,.access-card{background:#fff;border-radius:var(--r-l);box-shadow:var(--shadow);padding:44px}
+.about-card,.access-card{background:#fff;border-radius:var(--r-l);padding:44px;border:1px solid var(--line)}
 .philo{font-family:var(--maru);font-weight:700;font-size:24px;line-height:1.6;margin:18px 0 6px;color:var(--green-d)}
 .philo-sub{font-size:14px;color:var(--sub)}
 .director{display:grid;grid-template-columns:150px 1fr;gap:22px;margin-top:26px;padding-top:26px;border-top:1px dashed var(--line);align-items:center}
@@ -406,6 +436,7 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .route div{display:grid;grid-template-columns:64px 1fr;gap:14px;font-size:14px;line-height:1.7}
 .route dt{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--green-ll);color:var(--green-d);border-radius:var(--r-s);font-weight:700;font-size:12px;padding:8px 0;align-self:start}
 .route dt .i{font-size:22px}
+.route dt .ric{width:22px;height:22px;object-fit:contain}
 .map{margin:22px 0 18px;border-radius:var(--r);overflow:hidden;aspect-ratio:16/8;background:var(--cream2);position:relative}
 .map img{width:100%;height:100%;object-fit:cover}
 .access-card .btns{display:flex;flex-wrap:wrap;gap:10px}
@@ -416,6 +447,7 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 .urgent b{display:inline-block;background:var(--green-d);color:#fff;font-size:12px;border-radius:var(--r-s);padding:1px 12px;margin-bottom:6px}
 .urgent p{font-weight:700;font-size:15px;line-height:1.7}
 .rec-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rcard{display:block;border-radius:var(--r-l);box-shadow:var(--shadow)}
 .rcard .ph{aspect-ratio:3/4;border-radius:var(--r-l);overflow:hidden;position:relative}
 .rcard .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
 .rcard:hover .ph img{transform:scale(1.05)}
@@ -425,8 +457,9 @@ header.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);bac
 /* ===== フッター ===== */
 .ft-bnr{background:var(--cream);padding:48px 0}
 .bnrs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.bnrs a{background:#fff;border-radius:var(--r);padding:18px 20px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:14px;line-height:1.5}
+.bnrs a{background:#fff;border-radius:var(--r);padding:18px 20px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:14px;line-height:1.5;box-shadow:var(--shadow)}
 .bnrs a .i{font-size:26px;color:var(--green);flex:none}
+.bnrs a img.i{width:26px;height:26px;object-fit:contain}
 .bnrs a small{display:block;font-size:12px;color:var(--sub);font-weight:400}
 footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40px;font-size:14px}
 .ft{display:grid;grid-template-columns:1fr 1.7fr;gap:56px}
@@ -440,7 +473,7 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
 .ft-nav a:hover{color:var(--yellow)}
 .ft-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);font-size:12px}
 .ft-bottom ul{display:flex;gap:18px;flex-wrap:wrap}
-.pagetop{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;background:var(--green-dd);color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:var(--shadow);z-index:90}
+.pagetop{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;background:var(--green-dd);color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0px 2px 4px rgb(59 59 59 / 29%);z-index:90}
 .sp-fix{display:none}
 
 /* ===== レスポンシブ ===== */
@@ -453,13 +486,15 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
   .gnav,.util{display:none}
   .hd-btn.menu{display:flex}
   .kv-in{grid-template-columns:1fr 1fr}
-  .catch{font-size:40px}
+  .catch{font-size:clamp(38px,calc(6.78vw - 18.38px),56px)}
   .kv-badge{display:none}
 }
 @media (max-width:860px){
   body{font-size:15px}
   .wrap{padding:0 16px}
   .sec{padding:64px 0}
+  .quick-sec{padding-bottom:28px}
+  .dept-sec{padding-top:28px}
   h2{font-size:25px}
   .sec-head{margin-bottom:28px}
   .alert{font-size:13px}
@@ -469,40 +504,52 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
   .hd-main{display:none}
   .hd-btn{width:64px;font-size:10px}
   .hd-btn .i{font-size:20px}
+  .hd-btn img.i{width:20px;height:20px}
   .hd-btn.acc{display:none}
   .kv-in{grid-template-columns:1fr;min-height:0}
   .mosaic{order:-1;height:300px;padding:8px;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr}
   .mosaic .b,.mosaic .e{grid-column:auto}
   .mosaic figure:nth-child(n+4){display:none}
   .kv-txt{padding:24px 16px 40px}
-  .catch{font-size:31px;margin:16px 0 10px}
+  .catch{font-size:clamp(37px,calc(13.57vw - 6.38px),64px);margin:16px 0 10px}
   .kv-sub{font-size:14px;margin-bottom:22px}
   .purpose{grid-template-columns:repeat(2,1fr);gap:10px}
   .purpose a{flex-direction:row;justify-content:flex-start;padding:12px;font-size:13px;text-align:left}
   .purpose .ic{width:40px;height:40px;font-size:20px;flex:none}
+  .purpose .ic img{width:20px;height:20px}
   .kv-news{position:static;margin:0 16px 24px;max-width:none}
   .hours-card{grid-template-columns:1fr;padding:28px 20px;gap:28px;margin-top:0}
-  .er-sec{background:var(--red-l)}
-  .er-box,.ken,.role-in,.about-in,.rec-in,.ortho-top,.news-in,.ft,.dept-sub{grid-template-columns:1fr}
-  .er-photo,.ken .ph{min-height:220px}
+  .er-sec{background:var(--green-dd)}
+  .er-box,.ken,.role-in,.about-in,.rec-in,.news-in,.ft,.dept-sub,.ortho-head{grid-template-columns:1fr}
+  .role-head-row{flex-direction:column;align-items:stretch;gap:20px}
+  .role-head-row > div:first-child{max-width:none}
+  .ortho-nums-col{padding-top:0;margin-top:28px}
+  .ken .ph{min-height:220px}
   .er-body,.ken .body{padding:32px 20px}
-  .er-call{padding:18px}
-  .er-call a{font-size:30px;white-space:nowrap}
-  .er-call a .i{font-size:26px}
-  .er-facts{grid-template-columns:1fr}
+  .er-banner{margin:-32px -20px 20px;padding:12px 20px}
+  .er-cta{margin:20px -20px 0;padding:18px 20px}
+  .er-call p{font-size:18px}
+  .er-links{grid-template-columns:1fr}
+  .er-facts{grid-template-columns:1fr;margin-top:20px}
   .er-facts b{font-size:19px}
   .pagetop{display:none}
   .quick{grid-template-columns:1fr 1fr;gap:10px}
   .quick a{padding:12px;gap:10px;font-size:14px;line-height:1.4}
   .quick .ic{width:38px;height:38px;font-size:20px}
+  .quick .ic img{width:20px;height:20px}
   .quick .arr{display:none}
   .kw{grid-template-columns:1fr;padding:18px}
   .dept-grid{grid-template-columns:1fr 1fr;gap:12px}
   .dept .body{padding:12px}
   .dept h3{font-size:15px}
   .dept .arr{display:none}
+  .cycle{grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+  .feat4{padding:20px 12px}
+  .feat4 .tx{font-size:14px}
+  .feat4 b{font-size:30px}
   .sym{grid-template-columns:repeat(4,1fr);gap:12px 10px}
   .sym .c{font-size:24px}
+  .sym .c img{width:30px;height:30px}
   .sym a{font-size:12px}
   .ortho-nums b{font-size:30px}
   .docs{grid-template-columns:1fr;gap:14px;margin-top:32px}
@@ -516,7 +563,12 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
   .cycle{max-width:340px}
   .node{font-size:14px}
   .node .i{font-size:20px}
+  .node img.i{width:20px;height:20px}
   .courses{grid-template-columns:1fr}
+  .courses a{padding:12px;gap:10px;font-size:14px;line-height:1.4}
+  .courses a .ic{width:38px;height:38px}
+  .courses a img.i{width:20px;height:20px}
+  .courses a .arr{display:none}
   .data{grid-template-columns:1fr 1fr;gap:10px}
   .dcard{padding:18px 10px}
   .dcard b{font-size:34px}
@@ -541,6 +593,7 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
   .sp-fix{display:grid;grid-template-columns:1.3fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:120;background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.1)}
   .sp-fix a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:9px 4px;font-size:12px;font-weight:700;line-height:1.3}
   .sp-fix a .i{font-size:22px;color:var(--green)}
+  .sp-fix a img.i{width:22px;height:22px;object-fit:contain}
   .sp-fix a.er{background:var(--red);color:var(--red-ink)}
   .sp-fix a.er .i{color:#fff}
 }
@@ -595,11 +648,11 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
     <a class="logo" href="/"><img src="https://ocgh.jp/wp-content/themes/original/cmn/images/logo.png" alt="医療法人ヘブロン会 大宮中央総合病院" width="353" height="88"></a>
     <div class="hd-main">
       <div class="util">
-        <a href="/access/"><svg class="i"><use href="#i-pin"/></svg>アクセス</a>
-        <a href="/contact/"><svg class="i"><use href="#i-mail"/></svg>お問い合わせ</a>
-        <a href="/recruit/"><svg class="i"><use href="#i-people"/></svg>採用情報</a>
+        <a href="/access/"><img class="i" src="images/icons/thick_hd_util_pin.png" alt="">アクセス</a>
+        <a href="/contact/"><img class="i" src="images/icons/thick_hd_mail.png" alt="">お問い合わせ</a>
+        <a href="/recruit/"><img class="i" src="images/icons/thick_hd_people.png" alt="">採用情報</a>
         <div class="fsize">文字サイズ <span class="on">標準</span><span>大</span></div>
-        <div class="search"><svg class="i"><use href="#i-search"/></svg>サイト内検索</div>
+        <div class="search"><img class="i" src="images/icons/thick_hd_search.png" alt="">サイト内検索</div>
       </div>
       <nav aria-label="グローバルナビゲーション">
         <ul class="gnav">
@@ -613,9 +666,9 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
         </ul>
       </nav>
     </div>
-    <a class="hd-tel" href="tel:0486632501"><small>代表電話</small><b><svg class="i"><use href="#i-phone"/></svg>048-663-2501</b></a>
-    <a class="hd-btn acc" href="/access/"><svg class="i"><use href="#i-pin"/></svg>アクセス</a>
-    <a class="hd-btn er" href="/emergency/"><svg class="i"><use href="#i-amb"/></svg>24時間<br>救急外来</a>
+    <a class="hd-tel" href="tel:0486632501"><small>代表電話</small><b><img class="i" src="images/icons/thick_hbtn_phone.png" alt="">048-663-2501</b></a>
+    <a class="hd-btn acc" href="/access/"><img class="i" src="images/icons/thick_hd_btn_pin.png" alt="">アクセス</a>
+    <a class="hd-btn er" href="/emergency/"><img class="i" src="images/icons/thick_data_amb.png" alt="">24時間<br>救急外来</a>
     <a class="hd-btn menu" href="#"><svg class="i"><use href="#i-menu"/></svg>MENU</a>
   </div>
 </header>
@@ -630,12 +683,12 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
       <p class="catch">24時間365日、<br><em>地域の救急</em>を<br>受け入れる。</p>
       <p class="kv-sub">救急から回復期リハビリ、そして在宅まで。<br>北区・大宮の暮らしを、255床の総合病院が支えます。</p>
       <nav class="purpose" aria-label="目的別の入口">
-        <a href="/guide/"><span class="ic"><svg class="i"><use href="#i-steth"/></svg></span>受診される方へ</a>
-        <a href="/admission/"><span class="ic"><svg class="i"><use href="#i-bed"/></svg></span>入院・面会<br>される方へ</a>
-        <a class="er" href="/emergency/"><span class="ic"><svg class="i"><use href="#i-moon"/></svg></span>夜間・休日の<br>受診</a>
-        <a href="/symptoms/"><span class="ic"><svg class="i"><use href="#i-search"/></svg></span>症状から探す</a>
-        <a href="/kenshin/"><span class="ic"><svg class="i"><use href="#i-clip"/></svg></span>健診・<br>人間ドック</a>
-        <a href="/professionals/"><span class="ic"><svg class="i"><use href="#i-build"/></svg></span>医療機関・<br>救急隊の方へ</a>
+        <a href="/guide/"><span class="ic"><img src="images/icons/thick_steth.png" alt=""></span>受診される方へ</a>
+        <a href="/admission/"><span class="ic"><img src="images/icons/thick_bed.png" alt=""></span>入院・面会<br>される方へ</a>
+        <a class="er" href="/emergency/"><span class="ic"><img src="images/icons/thick_moon.png" alt=""></span>夜間・休日の<br>受診</a>
+        <a href="/symptoms/"><span class="ic"><img src="images/icons/thick_search.png" alt=""></span>症状から探す</a>
+        <a href="/kenshin/"><span class="ic"><img src="images/icons/thick_clip.png" alt=""></span>健診・<br>人間ドック</a>
+        <a href="/professionals/"><span class="ic"><img src="images/icons/thick_build.png" alt=""></span>医療機関・<br>救急隊の方へ</a>
       </nav>
     </div>
     <div class="mosaic">
@@ -652,7 +705,7 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
 </section>
 
 <!-- ===== 外来受付時間・休診情報 ===== -->
-<section class="hours" aria-labelledby="h-hours">
+<section class="sec hours" aria-labelledby="h-hours">
   <div class="wrap">
     <div class="hours-card">
       <div>
@@ -670,7 +723,7 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
         </dl>
       </div>
       <div class="closed">
-        <h3><svg class="i"><use href="#i-bell"/></svg>今週の休診・代診</h3>
+        <h3><img class="i" src="images/icons/thick_closed_bell.png" alt="">今週の休診・代診</h3>
         <ul>
           <li><time datetime="2026-11-21">11/21（土）</time><span>整形外科 早川医師 休診<br>（代診：細谷医師）</span></li>
           <li><time datetime="2026-11-24">11/24（火）</time><span>○○科 ○○医師 休診<span class="tmp">※自動表示</span></span></li>
@@ -679,10 +732,10 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
         <a class="more" href="/guide/closed/">休診・代診のお知らせ一覧<svg class="i"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="hbtns">
-        <a class="btn fill" href="/guide/schedule/"><svg class="i"><use href="#i-cal"/></svg>外来担当医表<svg class="i arr"><use href="#i-arrow"/></svg></a>
-        <a class="btn" href="/guide/closed/"><svg class="i"><use href="#i-bell"/></svg>休診・代診<svg class="i arr"><use href="#i-arrow"/></svg></a>
-        <a class="btn" href="#"><svg class="i"><use href="#i-doc"/></svg>マイナ在宅受付WEB<svg class="i arr"><use href="#i-arrow"/></svg></a>
-        <a class="tel" href="tel:0486632501"><small>お電話でのお問い合わせ（代表）</small><b><svg class="i"><use href="#i-phone"/></svg>048-663-2501</b></a>
+        <a class="btn fill" href="/guide/schedule/"><img class="i" src="images/icons/thick_hbtn_cal.png" alt="">外来担当医表<svg class="i arr"><use href="#i-arrow"/></svg></a>
+        <a class="btn" href="/guide/closed/"><img class="i" src="images/icons/thick_hbtn_bell.png" alt="">休診・代診<svg class="i arr"><use href="#i-arrow"/></svg></a>
+        <a class="btn" href="#"><img class="i" src="images/icons/thick_hbtn_doc.png" alt="">マイナ在宅受付WEB<svg class="i arr"><use href="#i-arrow"/></svg></a>
+        <a class="tel" href="tel:0486632501"><span><small>お電話でのお問い合わせ（代表）</small><b><img class="i" src="images/icons/thick_hbtn_phone.png" alt="">048-663-2501</b></span><svg class="i arr"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </div>
@@ -694,44 +747,46 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
     <div class="er-box">
       <div class="er-photo">
         <img src="https://ocgh.jp/wp-content/uploads/dr/kaneko2.jpg" alt="救急総合医療センターの医師" width="800" height="900" loading="lazy">
-        <span class="lbl"><svg class="i"><use href="#i-amb"/></svg>救急総合医療センター</span>
       </div>
       <div class="er-body">
+        <div class="er-banner"><img class="i" src="images/icons/thick_er_amb_white.png" alt="">救急総合医療センター</div>
         <span class="en">EMERGENCY</span>
         <h2 id="h-er">24時間365日の救急受入</h2>
         <p>当院は二次救急指定病院として、24時間365日、救急車と急な病気・けがの患者さんを受け入れています。夜間・休日も内科・外科・整形外科の医師が当直し、救急総合医療センターで初期診療から入院・手術まで対応します。</p>
-        <div class="er-call">
-          <p>夜間・休日に受診される方は、来院前にお電話ください</p>
-          <a href="tel:0486632501"><svg class="i"><use href="#i-phone"/></svg>048-663-2501</a>
-          <small>24時間受付／時間外は保証金をお預かりします</small>
+        <div class="er-cta">
+          <div class="er-call">
+            <p>夜間・休日に受診される方は、<br>来院前にお電話ください</p>
+            <small>24時間受付／時間外は保証金をお預かりします</small>
+          </div>
+          <div class="er-links">
+            <a class="btn red" href="tel:0486632501"><img class="i" src="images/icons/thick_er_phone_navy.png" alt="">048-663-2501</a>
+            <a class="btn fill" href="/emergency/">夜間・休日の受診<svg class="i"><use href="#i-arrow"/></svg></a>
+            <a class="btn" href="/emergency/center/">救急総合医療センター</a>
+            <a class="btn" href="/professionals/ems/">救急隊の皆様へ</a>
+          </div>
         </div>
-        <div class="er-facts">
-          <div>救急車の受入<b>年間5,000台以上</b></div>
-          <div>令和6年度<b>救急医療功労医療機関</b></div>
-        </div>
-        <div class="er-links">
-          <a class="btn red" href="/emergency/">夜間・休日の受診<svg class="i"><use href="#i-arrow"/></svg></a>
-          <a class="btn" href="/emergency/center/">救急総合医療センター</a>
-          <a class="btn" href="/professionals/ems/">救急隊の皆様へ</a>
-        </div>
+      </div>
+      <div class="er-facts">
+        <div><span>救急車の受入</span><b>年間<em>5,000</em>台以上</b></div>
+        <div><span>令和6年度</span><b>救急医療功労医療機関</b></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ===== よく見られているページ ===== -->
-<section class="sec" aria-labelledby="h-quick">
+<section class="sec quick-sec" aria-labelledby="h-quick">
   <div class="wrap">
     <div class="sec-head"><span class="en">QUICK LINKS</span><h2 id="h-quick">よく見られているページ</h2></div>
     <ul class="quick">
-      <li><a href="/guide/schedule/"><span class="ic"><svg class="i"><use href="#i-cal"/></svg></span>外来担当医表<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
-      <li><a href="/admission/visit/"><span class="ic"><svg class="i"><use href="#i-people"/></svg></span>面会<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
-      <li><a href="/guide/fever/"><span class="ic"><svg class="i"><use href="#i-thermo"/></svg></span>発熱外来<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
-      <li><a href="/guide/vaccination/"><span class="ic"><svg class="i"><use href="#i-syringe"/></svg></span>予防接種<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
-      <li><a href="/guide/certificate/"><span class="ic"><svg class="i"><use href="#i-doc"/></svg></span>診断書・証明書<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
-      <li><a href="/guide/shuttle/"><span class="ic"><svg class="i"><use href="#i-bus"/></svg></span>透析の送迎<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
-      <li><a href="/access/"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span>アクセス・駐車場<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
-      <li><a href="/kenshin/reserve/"><span class="ic"><svg class="i"><use href="#i-clip"/></svg></span>人間ドックの予約<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/schedule/"><span class="ic"><img src="images/icons/thick_quick_cal.png" alt=""></span>外来担当医表<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/admission/visit/"><span class="ic"><img src="images/icons/thick_quick_people.png" alt=""></span>面会<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/fever/"><span class="ic"><img src="images/icons/thick_quick_thermo.png" alt=""></span>発熱外来<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/vaccination/"><span class="ic"><img src="images/icons/thick_quick_syringe.png" alt=""></span>予防接種<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/certificate/"><span class="ic"><img src="images/icons/thick_quick_doc.png" alt=""></span>診断書・証明書<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/guide/shuttle/"><span class="ic"><img src="images/icons/thick_quick_bus.png" alt=""></span>透析の送迎<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/access/"><span class="ic"><img src="images/icons/thick_quick_pin.png" alt=""></span>アクセス・駐車場<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="/kenshin/reserve/"><span class="ic"><img src="images/icons/thick_quick_clip2.png" alt=""></span>人間ドックの予約<svg class="i arr"><use href="#i-arrow"/></svg></a></li>
     </ul>
     <div class="kw">
       <form role="search" action="/" onsubmit="return false"><label class="visually-hidden" for="q">サイト内検索</label><input id="q" type="search" placeholder="キーワードで探す（例：骨折、胃カメラ）"><button type="submit">検索</button></form>
@@ -746,12 +801,12 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
     <div class="sec-head"><span class="en">DEPARTMENTS</span><h2 id="h-dept">診療科・専門外来</h2><p class="lead">23の診療科と専門外来で、地域の皆さまの「困った」に対応します。どの科か迷うときは、総合内科へご相談ください。</p></div>
     <div class="dept-grid">
       <a class="dept" href="/orthopedics/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/riha/riha03.jpg" alt="整形外科の診療の様子" loading="lazy" width="600" height="375"></div><div class="body"><h3>整形外科<small>骨折・関節・脊椎</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
-      <a class="dept" href="/general_internal/"><div class="ph ill"><svg class="i"><use href="#i-steth"/></svg></div><div class="body"><h3>総合内科<small>何科か迷ったら</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
-      <a class="dept" href="/emergency/center/"><div class="ph ill" style="color:var(--green-d);background:var(--green-ll)"><svg class="i"><use href="#i-amb"/></svg></div><div class="body"><h3>救急総合医療センター<small>24時間365日</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/general_internal/"><div class="ph"><img src="images/dept/internal_medicine.jpg" alt="総合内科の診察室" loading="lazy" width="1200" height="678"></div><div class="body"><h3>総合内科<small>何科か迷ったら</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/emergency/center/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/2023/09/%E6%95%91%E6%80%A5.jpg" alt="救急総合医療センターの救急車" loading="lazy" width="600" height="375"></div><div class="body"><h3>救急総合医療センター<small>24時間365日</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
       <a class="dept" href="/endoscopy/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/naisikyou/center1.png" alt="内視鏡センターの検査の様子" loading="lazy" width="600" height="375"></div><div class="body"><h3>内視鏡センター<small>胃カメラ・大腸カメラ</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
-      <a class="dept" href="/surgery/"><div class="ph ill"><svg class="i"><use href="#i-heart"/></svg></div><div class="body"><h3>外科<small>消化器・一般外科</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
-      <a class="dept" href="/plastic_surgery/"><div class="ph ill"><svg class="i"><use href="#i-drop"/></svg></div><div class="body"><h3>形成外科<small>けが・やけど・傷あと</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
-      <a class="dept" href="/ent/"><div class="ph ill"><svg class="i"><use href="#i-ear"/></svg></div><div class="body"><h3>耳鼻咽喉科<small>副鼻腔炎・めまい</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/surgery/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/2023/12/geka.jpg" alt="外科の手術の様子" loading="lazy" width="600" height="375"></div><div class="body"><h3>外科<small>消化器・一般外科</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/plastic_surgery/"><div class="ph"><img src="images/dept/plastic_surgery.jpg" alt="形成外科の処置室" loading="lazy" width="1200" height="678"></div><div class="body"><h3>形成外科<small>けが・やけど・傷あと</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="dept" href="/otorhinolaryngology/"><div class="ph"><img src="https://ocgh.jp/wp-content/uploads/2023/08/gairai4.jpg" alt="耳鼻咽喉科の外来の様子" loading="lazy" width="600" height="375"></div><div class="body"><h3>耳鼻咽喉科<small>副鼻腔炎・めまい</small></h3><span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></div></a>
       <a class="dept all" href="/clinical_department/">診療科一覧を見る<span class="arr"><svg class="i"><use href="#i-arrow"/></svg></span></a>
     </div>
     <div class="dept-sub">
@@ -772,14 +827,14 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
   <div class="wrap">
     <div class="sec-head"><span class="en">SYMPTOMS</span><h2 id="h-sym">症状から探す</h2><p class="lead">どの科を受診すればよいか迷ったら、気になるところから探してみてください。</p></div>
     <ul class="sym">
-      <li><a href="#"><span class="c" aria-hidden="true">頭</span>頭痛・めまい</a></li>
-      <li><a href="#"><span class="c" aria-hidden="true">耳</span>耳・鼻・のど</a></li>
-      <li><a href="#"><span class="c" aria-hidden="true">胸</span>胸の痛み・息切れ</a></li>
-      <li><a href="#"><span class="c" aria-hidden="true">腹</span>お腹・胃腸</a></li>
-      <li><a href="#"><span class="c" aria-hidden="true">腰</span>腰・背中の痛み</a></li>
-      <li><a href="#"><span class="c" aria-hidden="true">膝</span>肩・ひざ・関節</a></li>
-      <li><a href="#"><span class="c" aria-hidden="true">傷</span>けが・やけど</a></li>
-      <li><a href="#"><span class="c" aria-hidden="true">診</span>健診で異常</a></li>
+      <li><a href="#"><span class="c"><img src="images/icons/illust_sym_head.png" alt=""></span>頭痛・めまい</a></li>
+      <li><a href="#"><span class="c"><img src="images/icons/illust_sym_ear.png" alt=""></span>耳・鼻・のど</a></li>
+      <li><a href="#"><span class="c"><img src="images/icons/illust_sym_lungs.png" alt=""></span>胸の痛み・息切れ</a></li>
+      <li><a href="#"><span class="c"><img src="images/icons/illust_sym_stomach.png" alt=""></span>お腹・胃腸</a></li>
+      <li><a href="#"><span class="c"><img src="images/icons/illust_sym_spine.png" alt=""></span>腰・背中の痛み</a></li>
+      <li><a href="#"><span class="c"><img src="images/icons/illust_sym_knee.png" alt=""></span>肩・ひざ・関節</a></li>
+      <li><a href="#"><span class="c"><img src="images/icons/illust_sym_bandage.png" alt=""></span>けが・やけど</a></li>
+      <li><a href="#"><span class="c"><img src="images/icons/illust_sym_clipboard.png" alt=""></span>健診で異常</a></li>
     </ul>
     <div class="sym-foot"><a class="btn" href="/symptoms_guide/">症状から診療科を探す<svg class="i"><use href="#i-arrow"/></svg></a></div>
   </div>
@@ -788,17 +843,19 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
 <!-- ===== 整形外科の専門医 ===== -->
 <section class="sec ortho" aria-labelledby="h-ortho">
   <div class="wrap">
-    <div class="ortho-top">
-      <div>
+    <div class="ortho-head">
+      <div class="ortho-top">
         <span class="en">ORTHOPEDICS</span>
         <h2 id="h-ortho">骨折・関節・背骨の痛みは、<br>整形外科の専門医へ</h2>
         <p class="lead">骨折などのけがから、股関節・ひざの人工関節、背骨（脊椎）の病気、スポーツによるけがまで。大学病院で診療と教育に携わってきた医師を含む整形外科専門医が、手術からリハビリまで一貫して担当します。</p>
       </div>
-      <div class="ortho-nums">
-        <div>整形外科の手術<b>670<small>件</small></b></div>
-        <div>骨折の手術<b>416<small>件</small></b></div>
-        <div>人工股関節<b>180<small>件</small></b></div>
-        <p>令和7年度（2025年度）実績</p>
+      <div class="ortho-nums-col">
+        <div class="ortho-nums">
+          <div><span>整形外科の手術</span><b>670<small>件</small></b></div>
+          <div><span>骨折の手術</span><b>416<small>件</small></b></div>
+          <div><span>人工股関節</span><b>180<small>件</small></b></div>
+        </div>
+        <p class="ortho-nums-note">令和7年度（2025年度）実績</p>
       </div>
     </div>
     <div class="docs">
@@ -828,7 +885,7 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
       </article>
     </div>
     <div class="ortho-foot">
-      <a class="btn fill" href="/orthopedics/">整形外科のご案内<svg class="i"><use href="#i-arrow"/></svg></a>
+      <a class="btn red" href="/orthopedics/">整形外科のご案内<svg class="i"><use href="#i-arrow"/></svg></a>
       <a class="btn" href="/spine/">脊椎外来</a>
       <a class="btn" href="/orthopedics/#doctors">医師紹介</a>
       <p>※16歳未満の方は、事前にお電話でお問い合わせください。</p>
@@ -837,7 +894,7 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
 </section>
 
 <!-- ===== 特長 ===== -->
-<section class="sec" aria-labelledby="h-feat">
+<section class="sec feat-sec" aria-labelledby="h-feat">
   <div class="wrap">
     <div class="sec-head"><span class="en">FEATURES</span><h2 id="h-feat">大宮中央総合病院の特長</h2><p class="lead">検査から治療、透析、リハビリまで。ひとつの病院で続けて受けられる体制を整えています。</p></div>
     <div class="feat">
@@ -864,14 +921,18 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
 <!-- ===== 地域における役割 ===== -->
 <section class="sec role" aria-labelledby="h-role">
   <div class="wrap role-in">
-    <div>
-      <span class="en">OUR ROLE</span>
-      <h2 id="h-role">地域における<br>大宮中央総合病院の役割</h2>
-      <p class="lead">救急で運ばれた方の治療から、回復期のリハビリ、療養、そしてご自宅での暮らしまで。大学病院や地域のクリニックと連携しながら、切れ目のない医療をお届けします。</p>
-      <div class="role-stats">
-        <div>紹介率<b>60.1%</b></div>
-        <div>在宅復帰率<b>88.5%</b></div>
-        <div style="align-self:end;box-shadow:none;background:none;padding:0 0 4px">2024年度</div>
+    <div class="role-intro">
+      <div class="role-head-row">
+        <div>
+          <span class="en">OUR ROLE</span>
+          <h2 id="h-role">地域における<br>大宮中央総合病院の役割</h2>
+          <p class="lead">救急で運ばれた方の治療から、回復期のリハビリ、療養、そしてご自宅での暮らしまで。大学病院や地域のクリニックと連携しながら、切れ目のない医療をお届けします。</p>
+        </div>
+        <div class="role-stats">
+          <div>紹介率<b>60.1%</b></div>
+          <div>在宅復帰率<b>88.5%</b></div>
+          <div style="align-self:end;border:none;background:none;padding:0 0 4px">2024年度</div>
+        </div>
       </div>
       <div class="univ">
         <h3>連携大学病院</h3>
@@ -879,13 +940,11 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
       </div>
       <div class="btns"><a class="btn fill" href="/about/">病院について<svg class="i"><use href="#i-arrow"/></svg></a><a class="btn" href="/professionals/transfer/">転院のご相談</a></div>
     </div>
-    <div class="cycle" role="img" aria-label="救急・急性期から回復期リハビリ、療養、在宅までを一つの病院と関連施設で支える図">
-      <div class="ring"></div>
-      <div class="core"><img src="https://ocgh.jp/wp-content/themes/original/cmn/images/logo.png" alt="" width="353" height="88"><span>許可病床 255床</span></div>
-      <div class="node n1"><svg class="i"><use href="#i-amb"/></svg><span>救急・急性期</span><small>一般病床165床</small></div>
-      <div class="node n2"><svg class="i"><use href="#i-walk"/></svg><span>回復期<br>リハビリ</span><small>47床</small></div>
-      <div class="node n3"><svg class="i"><use href="#i-bed"/></svg><span>療養</span><small>43床</small></div>
-      <div class="node n4"><svg class="i"><use href="#i-home"/></svg><span>在宅</span><small>訪問看護・看多機</small></div>
+    <div class="cycle" role="img" aria-label="救急・急性期、回復期リハビリ、療養、在宅までを一つの病院と関連施設で支える図">
+      <div class="feat4 n1"><div class="ic"><img class="i" src="images/icons/thick_data_amb.png" alt=""></div><div class="tx">救急・急性期<small>一般病床</small></div><b>165<small>床</small></b></div>
+      <div class="feat4 n2"><div class="ic"><img class="i" src="images/icons/thick_rehab_bars.svg" alt=""></div><div class="tx">回復期リハビリ</div><b>47<small>床</small></b></div>
+      <div class="feat4 n3"><div class="ic"><img class="i" src="images/icons/thick_data_bed.png" alt=""></div><div class="tx">療養</div><b>43<small>床</small></b></div>
+      <div class="feat4 n4"><div class="ic"><img class="i" src="images/icons/thick_build.png" alt=""></div><div class="tx">許可病床</div><b>255<small>床</small></b></div>
     </div>
   </div>
 </section>
@@ -900,10 +959,10 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
         <h2 id="h-ken">人間ドック・健康診断</h2>
         <p class="lead" style="color:var(--ink)">胃カメラや脳MRI、女性向けのコースまで。お仕事帰りにも受けやすい午後のコースもご用意しています。</p>
         <div class="courses">
-          <a href="#"><svg class="i"><use href="#i-clip"/></svg><span>人間ドック<small>胃カメラ・CT・腫瘍マーカー</small></span></a>
-          <a href="#"><svg class="i"><use href="#i-heart"/></svg><span>レディースドック<small>女性向けのコース</small></span></a>
-          <a href="#"><svg class="i"><use href="#i-bubble"/></svg><span>脳ドック<small>MRI・MRA・認知症リスク</small></span></a>
-          <a href="#"><svg class="i"><use href="#i-cal"/></svg><span>午後限定コース<small>CT・脳検査ほか</small></span></a>
+          <a href="#"><span class="ic"><img class="i" src="images/icons/thick_quick_clip2.png" alt=""></span><span>人間ドック<small>胃カメラ・CT・腫瘍マーカー</small></span><svg class="i arr"><use href="#i-arrow"/></svg></a>
+          <a href="#"><span class="ic"><img class="i" src="images/icons/thick_courses_heart_navy.png" alt=""></span><span>レディースドック<small>女性向けのコース</small></span><svg class="i arr"><use href="#i-arrow"/></svg></a>
+          <a href="#"><span class="ic"><img class="i" src="images/icons/thick_courses_brain_navy.png" alt=""></span><span>脳ドック<small>MRI・MRA・認知症リスク</small></span><svg class="i arr"><use href="#i-arrow"/></svg></a>
+          <a href="#"><span class="ic"><img class="i" src="images/icons/thick_quick_cal.png" alt=""></span><span>午後限定コース<small>CT・脳検査ほか</small></span><svg class="i arr"><use href="#i-arrow"/></svg></a>
         </div>
         <p class="ken-info">受付 平日 8:30〜17:00／土曜 8:30〜12:00<br>健診センター直通 <b>048-653-5266</b></p>
         <div class="btns"><a class="btn orange" href="/kenshin/reserve/">WEBで予約する<svg class="i"><use href="#i-arrow"/></svg></a><a class="btn" href="/kenshin/">コース・料金</a><a class="btn" href="/kenshin/company/">企業ご担当者さまへ</a></div>
@@ -920,25 +979,25 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
       <div class="tabs" role="tablist"><button role="tab" aria-selected="true">2025年度</button><button role="tab" aria-selected="false">2024年度</button><button role="tab" aria-selected="false">2023年度</button></div>
     </div>
     <div class="data">
-      <div class="dcard"><svg class="i"><use href="#i-amb"/></svg><h3>救急車の受入</h3><b>5,000<small>台以上</small></b><p>年間</p></div>
-      <div class="dcard"><svg class="i"><use href="#i-scope"/></svg><h3>内視鏡検査</h3><b>4,463<small>件</small></b><p>2025年度</p></div>
-      <div class="dcard"><svg class="i"><use href="#i-bone"/></svg><h3>整形外科の手術</h3><b>670<small>件</small></b><p>2025年度</p></div>
-      <div class="dcard"><svg class="i"><use href="#i-bed"/></svg><h3>病床数</h3><b>255<small>床</small></b><p>一般165・回復期リハ47・療養43</p></div>
-      <div class="dcard"><svg class="i"><use href="#i-drop"/></svg><h3>透析装置</h3><b>50<small>台</small></b><p>夜間・休日の緊急透析にも対応</p></div>
-      <div class="dcard"><svg class="i"><use href="#i-people"/></svg><h3>職員数</h3><b>498<small>人</small></b><p>パートを含む</p></div>
+      <div class="dcard"><img class="i" src="images/icons/thick_data_amb.png" alt=""><h3>救急車の受入</h3><b><span class="num" data-val="5000">5,000</span><small>台以上</small></b><p>年間</p></div>
+      <div class="dcard"><img class="i" src="images/icons/thick_data_scope.png" alt=""><h3>内視鏡検査</h3><b><span class="num" data-val="4463">4,463</span><small>件</small></b><p>2025年度</p></div>
+      <div class="dcard"><img class="i" src="images/icons/thick_data_bone.png" alt=""><h3>整形外科の手術</h3><b><span class="num" data-val="670">670</span><small>件</small></b><p>2025年度</p></div>
+      <div class="dcard"><img class="i" src="images/icons/thick_data_bed.png" alt=""><h3>病床数</h3><b><span class="num" data-val="255">255</span><small>床</small></b><p>一般165・回復期リハ47・療養43</p></div>
+      <div class="dcard"><img class="i" src="images/icons/thick_data_drop.png" alt=""><h3>透析装置</h3><b><span class="num" data-val="50">50</span><small>台</small></b><p>夜間・休日の緊急透析にも対応</p></div>
+      <div class="dcard"><img class="i" src="images/icons/thick_quick_people.png" alt=""><h3>職員数</h3><b><span class="num" data-val="498">498</span><small>人</small></b><p>パートを含む</p></div>
     </div>
     <p class="data-note">※数値は病院公表資料より。最新値に更新予定 <a class="more" href="/about/results/" style="margin-left:12px">診療実績を見る<svg class="i"><use href="#i-arrow"/></svg></a></p>
   </div>
 </section>
 
 <!-- ===== 医療機関・救急隊の皆様へ ===== -->
-<section class="sec" aria-labelledby="h-pro">
+<section class="sec pro-sec" aria-labelledby="h-pro">
   <div class="wrap">
     <div class="sec-head"><span class="en">FOR PROFESSIONALS</span><h2 id="h-pro">医療機関・救急隊の皆様へ</h2></div>
     <div class="pro">
-      <a class="pcard" href="/professionals/referral/"><span class="ic"><svg class="i"><use href="#i-build"/></svg></span><h3>患者さんのご紹介・共同利用</h3><p>地域連携室が窓口です。CT・MRIなどの共同利用、内視鏡検査の直接予約も承ります。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
-      <a class="pcard" href="/professionals/ems/"><span class="ic" style="background:var(--red);color:var(--red-ink)"><svg class="i"><use href="#i-amb"/></svg></span><h3>救急隊の皆様へ</h3><p>24時間365日の受入体制と、連絡窓口をご案内します。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
-      <a class="pcard" href="/professionals/transfer/"><span class="ic" style="background:var(--orange)"><svg class="i"><use href="#i-walk"/></svg></span><h3>転院のご相談</h3><p>急性期治療を終えた患者さんの、回復期リハビリ病棟・療養病棟への転院をご相談ください。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="pcard" href="/professionals/referral/"><span class="ic"><img class="pic" src="images/icons/thick_pro_build.png" alt=""></span><h3>患者さんのご紹介・共同利用</h3><p>地域連携室が窓口です。CT・MRIなどの共同利用、内視鏡検査の直接予約も承ります。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="pcard" href="/professionals/ems/"><span class="ic" style="background:var(--red);color:var(--red-ink)"><img class="pic" src="images/icons/thick_data_amb.png" alt=""></span><h3>救急隊の皆様へ</h3><p>24時間365日の受入体制と、連絡窓口をご案内します。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <a class="pcard" href="/professionals/transfer/"><span class="ic" style="background:var(--orange)"><img class="pic" src="images/icons/thick_pro_walk.png" alt=""></span><h3>転院のご相談</h3><p>急性期治療を終えた患者さんの、回復期リハビリ病棟・療養病棟への転院をご相談ください。</p><span class="more">詳しく見る<svg class="i"><use href="#i-arrow"/></svg></span></a>
     </div>
     <div class="pro-tel"><span>地域連携室</span><b>048-663-2501（代表）</b><span>FAX 048-666-4673</span><span class="tmp">※地域連携室の直通番号を確認</span></div>
   </div>
@@ -996,12 +1055,12 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
       <span class="en">ACCESS</span><h2>アクセス</h2>
       <p class="addr">〒331-0814 埼玉県さいたま市北区東大成町1-227<br><b>048-663-2501</b>（代表）　FAX 048-666-4673</p>
       <dl class="route">
-        <div><dt><svg class="i"><use href="#i-train"/></svg>電車</dt><dd>ニューシャトル「鉄道博物館駅」から徒歩5分<br>東武アーバンパークライン「北大宮駅」から徒歩約7分<span class="tmp">※要確定</span></dd></div>
-        <div><dt><svg class="i"><use href="#i-bus"/></svg>バス</dt><dd>東武バス（大42・大51）「赤芝・大宮中央病院入口」から徒歩2分<br>さいたま市コミュニティバス「大宮中央総合病院」下車</dd></div>
-        <div><dt><svg class="i"><use href="#i-car"/></svg>お車</dt><dd>旧中山道「大宮郵便局（北）」交差点から川越方向へ50m<br>駐車場あり（外来の方は3時間無料）</dd></div>
+        <div><dt><img class="ric" src="images/icons/thick_route_train.png" alt="">電車</dt><dd>ニューシャトル「鉄道博物館駅」から徒歩5分<br>東武アーバンパークライン「北大宮駅」から徒歩約7分<span class="tmp">※要確定</span></dd></div>
+        <div><dt><img class="ric" src="images/icons/thick_route_bus.png" alt="">バス</dt><dd>東武バス（大42・大51）「赤芝・大宮中央病院入口」から徒歩2分<br>さいたま市コミュニティバス「大宮中央総合病院」下車</dd></div>
+        <div><dt><img class="ric" src="images/icons/thick_route_car.png" alt="">お車</dt><dd>旧中山道「大宮郵便局（北）」交差点から川越方向へ50m<br>駐車場あり（外来の方は3時間無料）</dd></div>
       </dl>
       <div class="map"><img src="https://ocgh.jp/wp-content/uploads/map/g_map02.png" alt="大宮中央総合病院周辺の地図" loading="lazy" width="1572" height="834"></div>
-      <div class="btns"><a class="btn fill" href="https://www.google.com/maps/dir/?api=1&destination=大宮中央総合病院" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>現在地からの経路</a><a class="btn" href="/access/">アクセス・駐車場</a></div>
+      <div class="btns"><a class="btn fill" href="https://www.google.com/maps/dir/?api=1&destination=大宮中央総合病院" rel="noopener"><img class="i" src="images/icons/thick_access_pin_white.png" alt="">現在地からの経路</a><a class="btn" href="/access/">アクセス・駐車場</a></div>
     </div>
   </div>
 </section>
@@ -1029,9 +1088,9 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
 <!-- バナー -->
 <aside class="ft-bnr" aria-label="関連リンク">
   <div class="wrap bnrs">
-    <a href="https://kantaki-jurin.jp/" rel="noopener"><svg class="i"><use href="#i-home"/></svg><span>看護小規模多機能型居宅介護<br>いわつき樹林<small>関連施設</small></span></a>
-    <a href="https://kantaki-jurin.jp/houkan-jurin/" rel="noopener"><svg class="i"><use href="#i-heart"/></svg><span>訪問看護ステーション樹林<small>関連施設</small></span></a>
-    <a href="/about/booklet/"><svg class="i"><use href="#i-book"/></svg><span>広報誌「なのはな」<small>最新号 第9号</small></span></a>
+    <a href="https://kantaki-jurin.jp/" rel="noopener"><img class="i" src="images/icons/thick_bnr_home.png" alt=""><span>看護小規模多機能型居宅介護<br>いわつき樹林<small>関連施設</small></span></a>
+    <a href="https://kantaki-jurin.jp/houkan-jurin/" rel="noopener"><img class="i" src="images/icons/thick_bnr_heart.png" alt=""><span>訪問看護ステーション樹林<small>関連施設</small></span></a>
+    <a href="/about/booklet/"><img class="i" src="images/icons/thick_bnr_book.png" alt=""><span>広報誌「なのはな」<small>最新号 第9号</small></span></a>
     <a href="https://www.instagram.com/oomiya_cgh/" rel="noopener"><svg class="i"><use href="#i-insta"/></svg><span>公式Instagram<small>@oomiya_cgh</small></span></a>
   </div>
 </aside>
@@ -1060,9 +1119,9 @@ footer{background:var(--green-dd);color:rgba(255,255,255,.85);padding:64px 0 40p
 <a class="pagetop" href="#" aria-label="ページの先頭へ"><svg class="i"><use href="#i-up"/></svg></a>
 
 <nav class="sp-fix" aria-label="よく使うボタン">
-  <a class="er" href="tel:0486632501"><svg class="i"><use href="#i-phone"/></svg>救急・お電話</a>
-  <a href="/guide/schedule/"><svg class="i"><use href="#i-cal"/></svg>外来担当医表</a>
-  <a href="/access/"><svg class="i"><use href="#i-pin"/></svg>アクセス</a>
+  <a class="er" href="tel:0486632501"><img class="i" src="images/icons/thick_spfix_phone_white.png" alt="">救急・お電話</a>
+  <a href="/guide/schedule/"><img class="i" src="images/icons/thick_spfix_cal_lb.png" alt="">外来担当医表</a>
+  <a href="/access/"><img class="i" src="images/icons/thick_spfix_pin_lb.png" alt="">アクセス</a>
 </nav>
 
 <script>
@@ -1103,6 +1162,34 @@ document.querySelectorAll('.ncat button').forEach(function(b){
 document.querySelectorAll('.tabs button').forEach(function(b){
   b.addEventListener('click',function(){document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true')});
 });
+// 数字で見るセクションのカウントアップモーション
+(function(){
+  var nums=[].slice.call(document.querySelectorAll('.data .num'));
+  if(!nums.length) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function animate(el){
+    var target=parseFloat(el.dataset.val);
+    var dur=1200, start=null;
+    function step(ts){
+      if(!start) start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      var eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased).toLocaleString('ja-JP');
+      if(p<1) requestAnimationFrame(step);
+      else el.textContent=target.toLocaleString('ja-JP');
+    }
+    requestAnimationFrame(step);
+  }
+  nums.forEach(function(el){ el.textContent='0'; });
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(!entry.isIntersecting) return;
+      io.unobserve(entry.target);
+      animate(entry.target);
+    });
+  },{threshold:.4});
+  nums.forEach(function(el){ io.observe(el); });
+})();
 </script>
 </body>
 </html>
