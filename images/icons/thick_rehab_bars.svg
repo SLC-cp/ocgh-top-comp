@@ -1,0 +1,10 @@
+<svg viewBox="0 0 625 625" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#1B2A5C" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M110 470 L110 300 L255 300" />
+  <path d="M515 470 L515 300 L370 300" />
+  <circle cx="312" cy="190" r="34" />
+  <path d="M312 224 L312 340" />
+  <path d="M312 250 L255 300" />
+  <path d="M312 250 L370 300" />
+  <path d="M312 340 L265 410 L240 470" />
+  <path d="M312 340 L355 420 L385 470" />
+</svg>
